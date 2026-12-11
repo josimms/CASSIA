@@ -240,10 +240,16 @@ parameters_p[79,] <- c(2.163312, NA, NA) # sLc_litter - VESTIGIAL as of 2026-11-
 # against a kg-C growth/litter amount for kg N, instead of repeating that
 # conversion at each call site. carbon_share = 0.5 for all three sites, so
 # the conversion factor (/1000/0.5 = *0.002) is the same throughout.
-parameters_p[80,] <- c(4.9, NA, NA) * 0.002 # theta_N_needles - needle litter N concentration, Korhonen et al. (2013, Biogeosciences 10:1083-1095) Table 2, Hyytiala SMEAR II 2006-2008 (4.9 mg N/g dry mass)
+# Live tissue (PhotonsphereLab tree-density-input 99e8e34, 2026-11-29, agreed with the author 2026-11-25;
+# re-applied in her units 2026-12-08): theta_N_* are LIVE-tissue N concentrations, used for the growth N
+# costs and the N balance (sugar_model.cpp) and as the gross N of litter; retrans_* are resorption fractions
+# on a CONCENTRATION basis, so litter N concentration = theta_N_* x (1 - retrans_*). With the litter value
+# 4.9 as theta_N_needles and the per-needle resorption 0.73, the resorbed N was removed twice (needle litter
+# C:N ~378 instead of the measured ~104, Korhonen et al. 2013 Table 2).
+parameters_p[80,] <- c(12, NA, NA) * 0.002 # theta_N_needles - live (green) needle N concentration (12 mg N/g dry mass), measured on site, Palmroth and Hari (2001), as used in Korhonen et al. (2013, Biogeosciences 10:1083-1095, doi:10.5194/bg-10-1083-2013) Table 1
 parameters_p[81,] <- c(7.7, NA, NA) * 0.002 # theta_N_roots - fine root N concentration, Helmisaari et al. (2007), Scots pine stand near SMEAR II, quoted in Korhonen et al. (2013) Sect. 4.2 (7.7 mg N/g dry mass)
 parameters_p[82,] <- c(42.5, 42.5, 42.5) * 0.002 # theta_N_myco - Hogberg et al. (2021, New Phytologist), via Plant-FATE's nc_myco (42.5 mg N/g dry mass = 0.085 kg N/kg C - matches nc_myco directly, no conversion loss)
-parameters_p[83,] <- c(0.73, NA, NA) # retrans_needles - fraction of needle litter N resorbed before shedding, Korhonen et al. (2013) Sect. 3.6.2/3.6.3, Hyytiala
+parameters_p[83,] <- c(1 - 4.9/12, NA, NA) # retrans_needles - resorption on a concentration basis: 1 - litter/live = 1 - 4.9/12 = 0.592 (needle litter 4.9 mg N/g, Korhonen et al. 2013 Table 2, Hyytiala 2006-2008; live 12 mg N/g, Table 1); litter N = 0.024 x 0.408 = 0.0098 kg N/kg C (C:N ~102, measured ~104)
 parameters_p[84,] <- c(0.2, 0.2, 0.2) # retrans_roots - fine-root N concentration decline, control to fully senescent, Wojciechowska et al. (2020, Tree Physiology 40:987-1000), Populus trichocarpa - real measured value, not this site/species, applied generically
 parameters_p[85,] <- c(0.0, 0.0, 0.0) # retrans_myco - 0 by default: resorption has no clean biological analogue for a fungal symbiont's own shed tissue
 
@@ -285,6 +291,8 @@ parameters_p[88,] <- c(4.8, NA, NA) # xi_offset_litter - added to the prior year
 # Väriö (col 3) has no equivalent core data on hand yet - placeholder,
 # reusing the Hyde value pending a real Väriö-specific fit.
 parameters_p[90,] <- c(1.1901, 1.1901, 1.1901) # d_increment, mean ring-width increment (Hyde 2010-2015; Väriö placeholder)
+# Live-tissue N concentrations for the growth N costs (2026-11-29; replace literals in sugar_model.cpp,
+# which used litter values from Korhonen et al. 2013 Table 2).
 
 # Row 91 (2026-12-03): mycorrhiza_turnover_years - the structural litter/
 # death rate of mycorrhiza's standing biomass pool (actual_growth.cpp's
@@ -337,8 +345,8 @@ parameters_p[91,] <- c(50/365.25, 50/365.25, 50/365.25) # mycorrhiza_turnover_ye
 # wall/height/all below: still none independently sourced, applied
 # uniformly across sites.
 parameters_p[92,] <- c(2.1, 2.1, 2.1) * 0.002 # theta_N_bud (2.1 mg N/g dry mass) - Korhonen et al. (2013) Table 2, "Cones and seeds"
-parameters_p[93,] <- c(4.5, 4.5, 4.5) * 0.002 # theta_N_wall (4.5 mg N/g dry mass)
-parameters_p[94,] <- c(4.5, 4.5, 4.5) * 0.002 # theta_N_height (4.5 mg N/g dry mass)
+parameters_p[93,] <- c(0.72, 0.72, 0.72) * 0.002 # theta_N_wall - stem wood N concentration (0.72 mg N/g dry mass), Malkonen (1974), as used in Korhonen et al. (2013) Table 1 (live tissue, 99e8e34; was the old hard-coded 4.5)
+parameters_p[94,] <- c(0.72, 0.72, 0.72) * 0.002 # theta_N_height - stem wood N concentration (0.72 mg N/g dry mass), Malkonen (1974), as used in Korhonen et al. (2013) Table 1 (live tissue, 99e8e34; was the old hard-coded 4.5)
 parameters_p[95,] <- c(4.0, 4.0, 4.0) * 0.002 # theta_N_all (4.0 mg N/g dry mass)
 
 # Rows 96-97 (2026-12-04): sM0/sMc - mycorrhiza's own onset/cessation

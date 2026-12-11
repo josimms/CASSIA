@@ -274,6 +274,8 @@ struct CASSIA_parameters {
   // theta_N_needles/roots/myco: kg N/kg C (2026-12-03) - multiply directly
   // against a kg-C growth/litter amount for kg N. Previously mg N/g dry
   // mass (the literature's own units); see data-raw/building_data.R.
+  // Live-tissue values (growth N costs, gross litter N); retrans_* are
+  // resorption on a concentration basis (2026-11-29, re-applied 2026-12-08).
   double theta_N_needles;
   double theta_N_roots;
   double theta_N_myco;

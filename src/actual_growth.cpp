@@ -14,9 +14,10 @@ void actual_growth(int day,
                    double myco_allocation_today) {
 
   // Nitrogen content of litter, net of retranslocation (2026-11-05).
-  // N:C thresholds and retranslocation fractions are real, sourced
-  // CASSIA_parameters fields (parameters.theta_N_*/retrans_*, see
-  // data-raw/building_data.R for sourcing) rather than hardcoded here.
+  // theta_N_* are LIVE-tissue N concentrations and retrans_* resorption
+  // fractions on a concentration basis (2026-11-29), so litter N concentration
+  // = theta_N_* x (1 - retrans_*); the resorbed part is credited back to the
+  // tree's N balance (N_retranslocated_today). Sources: data-raw/building_data.R.
   double needle_litter_N_retrans = 0.0, root_litter_N_retrans = 0.0, myco_litter_N_retrans = 0.0;
 
   // day is 0-indexed here (day==0 is Jan 1); day_of_year is converted to

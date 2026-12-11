@@ -7,7 +7,10 @@
 #'
 #' @param weather Daily dataframe. Which columns are required depends on the
 #'   photosynthesis sub-model selected; columns not needed by the active
-#'   sub-model may be \code{NA} or absent. Always required:
+#'   sub-model may be \code{NA} or absent. The run stops if a required column
+#'   is absent or has \code{NA} (checked before the run by
+#'   \code{validate_weather_data()}; out-of-range values give a warning).
+#'   Always required:
 #'   \describe{
 #'     \item{dates}{Date (class \code{Date}, YYYY-MM-DD)}
 #'     \item{T}{Air temperature (°C)}
@@ -92,15 +95,20 @@
 #'   \code{sLc_litter} (width of the \code{fS^2}-based needle litter bell
 #'   curve, default \code{2.163312}, fitted against 2006-2016 Hyytiala
 #'   litter-trap data); \code{theta_N_needles}/\code{theta_N_roots}/
-#'   \code{theta_N_myco} (N:C-style thresholds, mg N / g dry mass, for
-#'   needle/root/mycorrhiza litter nitrogen content, defaults
-#'   \code{4.9}/\code{7.7}/\code{3.0} - needles and roots from Korhonen
-#'   et al. 2013 and Helmisaari et al. 2007 respectively, both Hyytiala
-#'   SMEAR II; mycorrhiza an unvalidated placeholder reusing roots');
-#'   and \code{retrans_needles}/\code{retrans_roots}/\code{retrans_myco}
-#'   (fraction of that litter nitrogen resorbed before shedding, defaults
-#'   \code{0.73}/\code{0.2}/\code{0.0} - needles from Korhonen et al.
-#'   2013, roots from Wojciechowska et al. 2020, \emph{Populus
+#'   \code{theta_N_myco} (live-tissue N, kg N / kg C, used for growth N
+#'   costs, the N balance, the N-capacity thresholds and as gross litter
+#'   N, defaults \code{0.024}/\code{0.0154}/\code{0.085}, i.e. 12/7.7/42.5
+#'   mg N / g dry mass - needles Palmroth and Hari 2001 and roots Helmisaari
+#'   et al. 2007, both as used in Korhonen et al. 2013, Hyytiala; mycorrhiza
+#'   Hogberg et al. 2021 via Plant-FATE), with \code{theta_N_wall} and
+#'   \code{theta_N_height} (\code{0.00144}, stem wood 0.72 mg N / g,
+#'   Malkonen 1974), \code{theta_N_bud} (\code{0.0042}, cones and seeds,
+#'   Korhonen et al. 2013) and \code{theta_N_all}; and
+#'   \code{retrans_needles}/\code{retrans_roots}/\code{retrans_myco}
+#'   (resorption on a concentration basis, litter N =
+#'   \code{theta_N} x (1 - \code{retrans}), defaults
+#'   \code{0.592}/\code{0.2}/\code{0.0} - needles 1 - 4.9/12 from Korhonen et al.
+#'   2013 Tables 1-2, roots from Wojciechowska et al. 2020, \emph{Populus
 #'   trichocarpa}; mycorrhiza 0 by default - no clean biological analogue
 #'   for a fungal symbiont's own shed tissue). See
 #'   \code{data-raw/building_data.R} for full sourcing and
@@ -214,6 +222,15 @@
 #'   to \code{TRUE} alongside \code{pipe_model_correction = TRUE} does not
 #'   override that. Independent of \code{pipe_model_correction}, this
 #'   argument is left at its own default. Default \code{TRUE}.
+#' @section Spin-up: On the standard path (\code{soil = FALSE}, \code{ecoevolutionary = FALSE}) every
+#'   run starts with a spin-up of \code{CASSIA_SPINUP_YEARS} years (20; a constant in
+#'   \code{R/CASSIA_cpp.R}, 0 switches it off). The spin-up weather is the first
+#'   \code{CASSIA_SPINUP_CYCLE} (10) years of \code{weather}, repeated in calendar order into the
+#'   years before it. During the spin-up the tree keeps its initial size: height and diameter are
+#'   reset to \code{h0} and \code{D0} at the start of each spin-up year and of the first real
+#'   year, while needle cohorts, roots, mycorrhiza, storage and soil water evolve. The GPP
+#'   reference (\code{GPP_ref_in}) is built from \code{weather} alone. The outputs cover the
+#'   dates of \code{weather} only.
 #' @param root_leaf_correction Logical. If \code{TRUE}, root growth is
 #'   damped (same Mäkelä 1999 eqn 28 mechanism as
 #'   \code{height_diameter_correction}, damping-only) toward a target
@@ -405,6 +422,13 @@
 #'   allometric Repola estimate from \code{D0}/\code{h0}. Default \code{0}
 #'   (derive it from Repola instead of using a fixed value).
 #' @param Throughfall Numeric. Throughfall fraction. Default \code{1}.
+#' @param no_trees Numeric (whole number) or \code{NULL}. Stand density
+#'   (trees per hectare), used to convert stand photosynthesis (g C m-2
+#'   day-1) into photosynthesis per tree and, with \code{leaf_area_from_leaf_mass},
+#'   leaf area per tree into LAI. \code{NULL} (default) uses the parameter
+#'   table's \code{no_trees} row (Hyde 650). A value given here overrides that
+#'   row, so a caller that also converts per-tree outputs to per area (e.g. a
+#'   coupling framework) uses one density for both.
 #' @param trenching_year Integer or \code{NA}. Year to apply trenching
 #'   (mycorrhiza cut-off). Default \code{NA}.
 #' @param nitrogen_change Logical. Enable nitrogen addition/change treatment.
@@ -599,6 +623,7 @@ CASSIA_cpp <- function(
     growth_photo_coef = 1,
     needle_mass_in = 0,
     Throughfall = 1,
+    no_trees = NULL,
     trenching_year = NA,
 
     nitrogen_change = FALSE,
@@ -621,6 +646,17 @@ CASSIA_cpp <- function(
 
   # Is the site is the known sites?
   validate_site(site)
+
+  # Stand density (trees per hectare). Default: the parameter table's `no_trees` row (the author's site
+  # values; Hyde 650 since 2026-12-07). Given here, it overrides that row, so a caller (e.g. a coupling
+  # framework that also converts per-tree litter to per area) uses one density for both.
+  if (!is.null(no_trees)) {
+    if (!is.numeric(no_trees) || length(no_trees) != 1 || !is.finite(no_trees) || no_trees <= 0 ||
+        no_trees != round(no_trees)) {
+      stop("no_trees must be a single positive whole number (trees per hectare)")
+    }
+    parameters["no_trees", ] <- as.integer(no_trees)
+  }
 
   # pipe_model_correction is a convenience OR, not a replacement: it can
   # only turn height_diameter_correction/root_leaf_correction/
@@ -710,6 +746,11 @@ CASSIA_cpp <- function(
     stop("No photosynthesis model is selected.")
   }
 
+  # Columns and NA in the drivers the selected sub-model reads (stops), value ranges (warnings).
+  # Within the model a missing value still propagates as before (e.g. root growth is 0 on a day with NA
+  # soil drivers); this check makes such input visible before the run instead of after it.
+  validate_weather_data(weather, photosynthesis_as_input, ecoevolutionary, phydro)
+
   #####
   ## Model conditions derived from model inputs
   #####
@@ -738,17 +779,33 @@ CASSIA_cpp <- function(
       nrow(weather), weather$dates[1], weather$dates[nrow(weather)]))
   }
 
+  # Spin-up at fixed tree size (CASSIA_SPINUP_YEARS, end of this file; standard path only): the
+  # C++ core runs the spin-up years in front of the real weather and resets height and diameter
+  # to h0/D0 at the start of each of them and of the first real year (setting spinup_years).
+  # GPP_ref_in is forced first, so its default is built from the real weather only.
+  force(GPP_ref_in)
+  spinup <- if (!soil && !ecoevolutionary) as.integer(CASSIA_SPINUP_YEARS) else 0L
+  weather_run <- weather
+  run_start <- start_year
+  if (spinup > 0) {
+    weather_run <- cassia_spinup_weather(weather, spinup, CASSIA_SPINUP_CYCLE)
+    run_start <- start_year - spinup
+  }
+  spinup_days <- nrow(weather_run) - nrow(weather)
+  updated_settings$spinup_years <- spinup
+
   # Step-wise run (cassia_init()): same set-up as CASSIA_yearly, returned as a run handle
   if (.return_run) {
     if (soil || ecoevolutionary) {
       stop("the step-wise run supports the standard CASSIA path only (soil = FALSE, ecoevolutionary = FALSE)")
     }
-    ptr <- cassia_init_cpp(start_year, end_year, weather, GPP_ref_in,
+    ptr <- cassia_init_cpp(run_start, end_year, weather_run, GPP_ref_in,
                            pPREL, t(parameters), common, t(ratios), t(sperling), phydro_param,
                            needle_mass_in,
                            Throughfall, surplus_c, nitrogen_change, nitrogen_contrast,
                            updated_settings)
-    return(structure(list(ptr = ptr, dates = as.Date(weather$dates)), class = "cassia_run"))
+    if (spinup_days > 0) cassia_step_cpp(ptr, as.integer(spinup_days))   # the handle starts at the real start
+    return(structure(list(ptr = ptr, dates = as.Date(weather$dates), offset = spinup_days), class = "cassia_run"))
   }
 
   if (soil) {
@@ -764,13 +821,54 @@ CASSIA_cpp <- function(
                       Throughfall, surplus_c, nitrogen_change, nitrogen_contrast, trenching_year,
                       updated_settings)
   } else {
-    out <- CASSIA_yearly(start_year, end_year, weather, GPP_ref_in,
+    out <- CASSIA_yearly(run_start, end_year, weather_run, GPP_ref_in,
                          pPREL, t(parameters), common, t(ratios), t(sperling), phydro_param,
                          needle_mass_in,
                          Throughfall, surplus_c, nitrogen_change, nitrogen_contrast,
                          updated_settings)
+    if (spinup_days > 0) out <- cassia_drop_spinup(out, nrow(weather_run), spinup_days)
   }
 
   return(out)
+}
+
+# Spin-up of the standard path (see the Spin-up section of ?CASSIA_cpp; 2026-12-08,
+# tested 2026-12-07 against no spin-up and a grow-in design: the pools converge in about 10 years; 20 chosen).
+# Change these to change the spin-up; CASSIA_SPINUP_YEARS = 0 switches it off.
+CASSIA_SPINUP_YEARS <- 20L   # years of spin-up before the first year of the weather
+CASSIA_SPINUP_CYCLE <- 10L   # the spin-up repeats the first CASSIA_SPINUP_CYCLE years of the weather
+
+# Spin-up weather: the first `cycle` years of `weather` repeated in calendar order into the `years` years
+# before it (day of year kept; 29 February dropped, or 28 February repeated for a leap year), then `weather`.
+cassia_spinup_weather <- function(weather, years, cycle) {
+  y0 <- as.integer(format(as.Date(weather$dates[1]), "%Y"))
+  n_real <- length(unique(format(as.Date(weather$dates), "%Y")))
+  src_years <- y0 + 0:(min(cycle, n_real) - 1)
+  out <- vector("list", years)
+  for (i in seq_len(years)) {
+    target <- y0 - years + i - 1
+    src <- weather[format(as.Date(weather$dates), "%Y") == src_years[(i - 1) %% length(src_years) + 1], , drop = FALSE]
+    src <- src[format(as.Date(src$dates), "%m-%d") != "02-29", , drop = FALSE]
+    days <- seq(as.Date(sprintf("%d-01-01", target)), as.Date(sprintf("%d-12-31", target)), by = "day")
+    if (length(days) == 366) src <- src[c(1:59, 59, 60:365), , drop = FALSE]
+    src$dates <- days
+    out[[i]] <- src
+  }
+  w <- rbind(do.call(rbind, out), weather)
+  rownames(w) <- NULL
+  w
+}
+
+# Drop the spin-up days from the daily output tables of CASSIA_yearly.
+cassia_drop_spinup <- function(out, total_days, spinup_days) {
+  keep <- (spinup_days + 1):total_days
+  for (n in names(out)) {
+    if (is.data.frame(out[[n]]) && nrow(out[[n]]) == total_days) {
+      df <- out[[n]][keep, , drop = FALSE]
+      rownames(df) <- NULL
+      out[[n]] <- df
+    }
+  }
+  out
 }
 

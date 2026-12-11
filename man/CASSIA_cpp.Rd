@@ -71,6 +71,7 @@ CASSIA_cpp(
   growth_photo_coef = 1,
   needle_mass_in = 0,
   Throughfall = 1,
+  no_trees = NULL,
   trenching_year = NA,
   nitrogen_change = FALSE,
   nitrogen_contrast = FALSE,
@@ -87,7 +88,10 @@ CASSIA_cpp(
 \arguments{
 \item{weather}{Daily dataframe. Which columns are required depends on the
 photosynthesis sub-model selected; columns not needed by the active
-sub-model may be \code{NA} or absent. Always required:
+sub-model may be \code{NA} or absent. The run stops if a required column
+is absent or has \code{NA} (checked before the run by
+\code{validate_weather_data()}; out-of-range values give a warning).
+Always required:
 \describe{
   \item{dates}{Date (class \code{Date}, YYYY-MM-DD)}
   \item{T}{Air temperature (°C)}
@@ -183,15 +187,20 @@ are the big parameter/common/etc. tables): \code{tau_H}/\code{tau_R}/
 \code{sLc_litter} (width of the \code{fS^2}-based needle litter bell
 curve, default \code{2.163312}, fitted against 2006-2016 Hyytiala
 litter-trap data); \code{theta_N_needles}/\code{theta_N_roots}/
-\code{theta_N_myco} (N:C-style thresholds, mg N / g dry mass, for
-needle/root/mycorrhiza litter nitrogen content, defaults
-\code{4.9}/\code{7.7}/\code{3.0} - needles and roots from Korhonen
-et al. 2013 and Helmisaari et al. 2007 respectively, both Hyytiala
-SMEAR II; mycorrhiza an unvalidated placeholder reusing roots');
+\code{theta_N_myco} (live-tissue N, kg N / kg C, used for growth N
+costs, the N balance, the N-capacity thresholds and as gross litter
+N, defaults \code{0.024}/\code{0.0154}/\code{0.085}, i.e. 12/7.7/42.5
+mg N / g dry mass - needles Palmroth and Hari 2001 and roots Helmisaari
+et al. 2007, both as used in Korhonen et al. 2013, Hyytiala; mycorrhiza
+Hogberg et al. 2021 via Plant-FATE), with \code{theta_N_wall} and
+\code{theta_N_height} (\code{0.00144}, stem wood 0.72 mg N / g,
+Malkonen 1974), \code{theta_N_bud} (\code{0.0042}, cones and seeds,
+Korhonen et al. 2013) and \code{theta_N_all};
 and \code{retrans_needles}/\code{retrans_roots}/\code{retrans_myco}
-(fraction of that litter nitrogen resorbed before shedding, defaults
-\code{0.73}/\code{0.2}/\code{0.0} - needles from Korhonen et al.
-2013, roots from Wojciechowska et al. 2020, \emph{Populus
+(resorption on a concentration basis, litter N concentration =
+\code{theta_N} x (1 - \code{retrans}), defaults
+\code{0.592}/\code{0.2}/\code{0.0} - needles 1 - 4.9/12 from Korhonen et al.
+2013 Tables 1-2, roots from Wojciechowska et al. 2020, \emph{Populus
 trichocarpa}; mycorrhiza 0 by default - no clean biological analogue
 for a fungal symbiont's own shed tissue). See
 \code{data-raw/building_data.R} for full sourcing and
@@ -547,6 +556,14 @@ allometric Repola estimate from \code{D0}/\code{h0}. Default \code{0}
 
 \item{Throughfall}{Numeric. Throughfall fraction. Default \code{1}.}
 
+\item{no_trees}{Numeric (whole number) or \code{NULL}. Stand density
+(trees per hectare), used to convert stand photosynthesis (g C m-2
+day-1) into photosynthesis per tree and, with \code{leaf_area_from_leaf_mass},
+leaf area per tree into LAI. \code{NULL} (default) uses the parameter
+table's \code{no_trees} row (Hyde 650). A value given here overrides that
+row, so a caller that also converts per-tree outputs to per area (e.g. a
+coupling framework) uses one density for both.}
+
 \item{trenching_year}{Integer or \code{NA}. Year to apply trenching
 (mycorrhiza cut-off). Default \code{NA}.}
 
@@ -598,6 +615,18 @@ dynamics and mycorrhizal interactions for an individual Scots pine in boreal
 conditions. Built-in parameter sets and weather data are included for
 Hyytiälä (\code{"Hyde"}) and Lettosuo.
 }
+\section{Spin-up}{
+On the standard path (\code{soil = FALSE}, \code{ecoevolutionary = FALSE}) every
+run starts with a spin-up of \code{CASSIA_SPINUP_YEARS} years (20; a constant in
+\code{R/CASSIA_cpp.R}, 0 switches it off). The spin-up weather is the first
+\code{CASSIA_SPINUP_CYCLE} (10) years of \code{weather}, repeated in calendar order into the
+years before it. During the spin-up the tree keeps its initial size: height and diameter are
+reset to \code{h0} and \code{D0} at the start of each spin-up year and of the first real
+year, while needle cohorts, roots, mycorrhiza, storage and soil water evolve. The GPP
+reference (\code{GPP_ref_in}) is built from \code{weather} alone. The outputs cover the
+dates of \code{weather} only.
+}
+
 \examples{
 \dontrun{
 weather_original$dates <- as.Date(
