@@ -52,9 +52,11 @@ out <- CASSIA_cpp(weather = data_format, site = "Hyde", preles = TRUE,
 Gaps in the SMEAR II PAR and soil drivers are filled (2026-11-29):
 PAR by linear interpolation; TSA and TSB by linear regression on the
 neighbouring sensors \code{tsoil_A} and \code{tsoil_B1} (r 0.998), then
-short-gap interpolation; MB by interpolation of gaps of up to 7 days, then
-by linear regression on \code{wsoil_30} (r 0.62; 833 days in 2018–2022);
-any remaining day takes the day-of-year mean. Which method filled each
+short-gap interpolation. MB (changed 2026-12-27): short gaps interpolated;
+gaps in 2018–2022 by linear regression on the SMEAR II probes near pit 50
+(r 0.96); from 11 October 2022, when the probes were replaced, readings
+scaled to the level of the old probes
+(\eqn{0.0699 + 1.2866 x}{0.0699 + 1.2866 x}). Which method filled each
 day is recorded in \file{data-raw/Hyde_weather_CASSIA_fill.csv}. The
 previous version left TSA/TSB missing in 2005–2016 and MB in 2018–2022,
 which switched root growth off in those years.
