@@ -4750,152 +4750,152 @@ Date,PAR,TSA,TSB,MB
 2018-01-01,measured,measured,measured,measured
 2018-01-02,measured,measured,measured,measured
 2018-01-03,measured,measured,measured,measured
-2018-01-04,measured,measured,measured,interpolated (gap <= 7 d)
+2018-01-04,measured,measured,measured,regression on pit 50
 2018-01-05,measured,measured,measured,measured
-2018-01-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
+2018-01-06,measured,measured,measured,regression on pit 50
+2018-01-07,measured,measured,measured,regression on pit 50
+2018-01-08,measured,measured,measured,regression on pit 50
+2018-01-09,measured,measured,measured,regression on pit 50
+2018-01-10,measured,measured,measured,regression on pit 50
+2018-01-11,measured,measured,measured,regression on pit 50
+2018-01-12,measured,measured,measured,regression on pit 50
+2018-01-13,measured,measured,measured,regression on pit 50
+2018-01-14,measured,measured,measured,regression on pit 50
 2018-01-15,measured,measured,measured,measured
 2018-01-16,measured,measured,measured,measured
 2018-01-17,measured,measured,measured,measured
-2018-01-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-01-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-02-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-03-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-17,measured,measured,measured,day-of-year mean
-2018-04-18,measured,measured,measured,day-of-year mean
-2018-04-19,measured,measured,measured,day-of-year mean
-2018-04-20,measured,measured,measured,day-of-year mean
-2018-04-21,measured,measured,measured,day-of-year mean
-2018-04-22,measured,measured,measured,day-of-year mean
-2018-04-23,measured,measured,measured,day-of-year mean
-2018-04-24,measured,measured,measured,day-of-year mean
-2018-04-25,measured,measured,measured,day-of-year mean
-2018-04-26,measured,measured,measured,day-of-year mean
-2018-04-27,measured,measured,measured,day-of-year mean
-2018-04-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-04-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-03,measured,measured,measured,day-of-year mean
-2018-05-04,measured,measured,measured,day-of-year mean
-2018-05-05,measured,measured,measured,day-of-year mean
-2018-05-06,measured,measured,measured,day-of-year mean
-2018-05-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-05-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
+2018-01-18,measured,measured,measured,regression on pit 50
+2018-01-19,measured,measured,measured,regression on pit 50
+2018-01-20,measured,measured,measured,regression on pit 50
+2018-01-21,measured,measured,measured,regression on pit 50
+2018-01-22,measured,measured,measured,regression on pit 50
+2018-01-23,measured,measured,measured,regression on pit 50
+2018-01-24,measured,measured,measured,regression on pit 50
+2018-01-25,measured,measured,measured,regression on pit 50
+2018-01-26,measured,measured,measured,regression on pit 50
+2018-01-27,measured,measured,measured,regression on pit 50
+2018-01-28,measured,measured,measured,regression on pit 50
+2018-01-29,measured,measured,measured,regression on pit 50
+2018-01-30,measured,measured,measured,regression on pit 50
+2018-01-31,measured,measured,measured,regression on pit 50
+2018-02-01,measured,measured,measured,regression on pit 50
+2018-02-02,measured,measured,measured,regression on pit 50
+2018-02-03,measured,measured,measured,regression on pit 50
+2018-02-04,measured,measured,measured,regression on pit 50
+2018-02-05,measured,measured,measured,regression on pit 50
+2018-02-06,measured,measured,measured,regression on pit 50
+2018-02-07,measured,measured,measured,regression on pit 50
+2018-02-08,measured,measured,measured,regression on pit 50
+2018-02-09,measured,measured,measured,regression on pit 50
+2018-02-10,measured,measured,measured,regression on pit 50
+2018-02-11,measured,measured,measured,regression on pit 50
+2018-02-12,measured,measured,measured,regression on pit 50
+2018-02-13,measured,measured,measured,regression on pit 50
+2018-02-14,measured,measured,measured,regression on pit 50
+2018-02-15,measured,measured,measured,regression on pit 50
+2018-02-16,measured,measured,measured,regression on pit 50
+2018-02-17,measured,measured,measured,regression on pit 50
+2018-02-18,measured,measured,measured,regression on pit 50
+2018-02-19,measured,measured,measured,regression on pit 50
+2018-02-20,measured,measured,measured,regression on pit 50
+2018-02-21,measured,measured,measured,regression on pit 50
+2018-02-22,measured,measured,measured,regression on pit 50
+2018-02-23,measured,measured,measured,regression on pit 50
+2018-02-24,measured,measured,measured,regression on pit 50
+2018-02-25,measured,measured,measured,regression on pit 50
+2018-02-26,measured,measured,measured,regression on pit 50
+2018-02-27,measured,measured,measured,regression on pit 50
+2018-02-28,measured,measured,measured,regression on pit 50
+2018-03-01,measured,measured,measured,regression on pit 50
+2018-03-02,measured,measured,measured,regression on pit 50
+2018-03-03,measured,measured,measured,regression on pit 50
+2018-03-04,measured,measured,measured,regression on pit 50
+2018-03-05,measured,measured,measured,regression on pit 50
+2018-03-06,measured,measured,measured,regression on pit 50
+2018-03-07,measured,measured,measured,regression on pit 50
+2018-03-08,measured,measured,measured,regression on pit 50
+2018-03-09,measured,measured,measured,regression on pit 50
+2018-03-10,measured,measured,measured,regression on pit 50
+2018-03-11,measured,measured,measured,regression on pit 50
+2018-03-12,measured,measured,measured,regression on pit 50
+2018-03-13,measured,measured,measured,regression on pit 50
+2018-03-14,measured,measured,measured,regression on pit 50
+2018-03-15,measured,measured,measured,regression on pit 50
+2018-03-16,measured,measured,measured,regression on pit 50
+2018-03-17,measured,measured,measured,regression on pit 50
+2018-03-18,measured,measured,measured,regression on pit 50
+2018-03-19,measured,measured,measured,regression on pit 50
+2018-03-20,measured,measured,measured,regression on pit 50
+2018-03-21,measured,measured,measured,regression on pit 50
+2018-03-22,measured,measured,measured,regression on pit 50
+2018-03-23,measured,measured,measured,regression on pit 50
+2018-03-24,measured,measured,measured,regression on pit 50
+2018-03-25,measured,measured,measured,regression on pit 50
+2018-03-26,measured,measured,measured,regression on pit 50
+2018-03-27,measured,measured,measured,regression on pit 50
+2018-03-28,measured,measured,measured,regression on pit 50
+2018-03-29,measured,measured,measured,regression on pit 50
+2018-03-30,measured,measured,measured,regression on pit 50
+2018-03-31,measured,measured,measured,regression on pit 50
+2018-04-01,measured,measured,measured,regression on pit 50
+2018-04-02,measured,measured,measured,regression on pit 50
+2018-04-03,measured,measured,measured,regression on pit 50
+2018-04-04,measured,measured,measured,regression on pit 50
+2018-04-05,measured,measured,measured,regression on pit 50
+2018-04-06,measured,measured,measured,regression on pit 50
+2018-04-07,measured,measured,measured,regression on pit 50
+2018-04-08,measured,measured,measured,regression on pit 50
+2018-04-09,measured,measured,measured,regression on pit 50
+2018-04-10,measured,measured,measured,regression on pit 50
+2018-04-11,measured,measured,measured,regression on pit 50
+2018-04-12,measured,measured,measured,regression on pit 50
+2018-04-13,measured,measured,measured,regression on pit 50
+2018-04-14,measured,measured,measured,regression on pit 50
+2018-04-15,measured,measured,measured,regression on pit 50
+2018-04-16,measured,measured,measured,regression on pit 50
+2018-04-17,measured,measured,measured,regression on pit 50
+2018-04-18,measured,measured,measured,regression on pit 50
+2018-04-19,measured,measured,measured,regression on pit 50
+2018-04-20,measured,measured,measured,regression on pit 50
+2018-04-21,measured,measured,measured,regression on pit 50
+2018-04-22,measured,measured,measured,regression on pit 50
+2018-04-23,measured,measured,measured,regression on pit 50
+2018-04-24,measured,measured,measured,regression on pit 50
+2018-04-25,measured,measured,measured,regression on pit 50
+2018-04-26,measured,measured,measured,regression on pit 50
+2018-04-27,measured,measured,measured,regression on pit 50
+2018-04-28,measured,measured,measured,regression on pit 50
+2018-04-29,measured,measured,measured,regression on pit 50
+2018-04-30,measured,measured,measured,regression on pit 50
+2018-05-01,measured,measured,measured,regression on pit 50
+2018-05-02,measured,measured,measured,regression on pit 50
+2018-05-03,measured,measured,measured,regression on pit 50
+2018-05-04,measured,measured,measured,regression on pit 50
+2018-05-05,measured,measured,measured,regression on pit 50
+2018-05-06,measured,measured,measured,regression on pit 50
+2018-05-07,measured,measured,measured,regression on pit 50
+2018-05-08,measured,measured,measured,regression on pit 50
+2018-05-09,measured,measured,measured,regression on pit 50
+2018-05-10,measured,measured,measured,regression on pit 50
+2018-05-11,measured,measured,measured,regression on pit 50
+2018-05-12,measured,measured,measured,regression on pit 50
+2018-05-13,measured,measured,measured,regression on pit 50
+2018-05-14,measured,measured,measured,regression on pit 50
+2018-05-15,measured,measured,measured,regression on pit 50
+2018-05-16,measured,measured,measured,regression on pit 50
+2018-05-17,measured,measured,measured,regression on pit 50
+2018-05-18,measured,measured,measured,regression on pit 50
+2018-05-19,measured,measured,measured,regression on pit 50
+2018-05-20,measured,measured,measured,regression on pit 50
+2018-05-21,measured,measured,measured,regression on pit 50
+2018-05-22,measured,measured,measured,regression on pit 50
+2018-05-23,measured,measured,measured,regression on pit 50
+2018-05-24,measured,measured,measured,regression on pit 50
+2018-05-25,measured,measured,measured,regression on pit 50
+2018-05-26,measured,measured,measured,regression on pit 50
+2018-05-27,measured,measured,measured,regression on pit 50
+2018-05-28,measured,measured,measured,regression on pit 50
+2018-05-29,measured,measured,measured,regression on pit 50
 2018-05-30,measured,measured,measured,measured
 2018-05-31,measured,measured,measured,measured
 2018-06-01,measured,measured,measured,measured
@@ -5017,145 +5017,145 @@ Date,PAR,TSA,TSB,MB
 2018-09-25,measured,measured,measured,measured
 2018-09-26,measured,measured,measured,measured
 2018-09-27,measured,measured,measured,measured
-2018-09-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-09-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-09-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-10-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-11-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2018-12-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-01-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2019-02-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
+2018-09-28,measured,measured,measured,regression on pit 50
+2018-09-29,measured,measured,measured,regression on pit 50
+2018-09-30,measured,measured,measured,regression on pit 50
+2018-10-01,measured,measured,measured,regression on pit 50
+2018-10-02,measured,measured,measured,regression on pit 50
+2018-10-03,measured,measured,measured,regression on pit 50
+2018-10-04,measured,measured,measured,regression on pit 50
+2018-10-05,measured,measured,measured,regression on pit 50
+2018-10-06,measured,measured,measured,regression on pit 50
+2018-10-07,measured,measured,measured,regression on pit 50
+2018-10-08,measured,measured,measured,regression on pit 50
+2018-10-09,measured,measured,measured,regression on pit 50
+2018-10-10,measured,measured,measured,regression on pit 50
+2018-10-11,measured,measured,measured,regression on pit 50
+2018-10-12,measured,measured,measured,regression on pit 50
+2018-10-13,measured,measured,measured,regression on pit 50
+2018-10-14,measured,measured,measured,regression on pit 50
+2018-10-15,measured,measured,measured,regression on pit 50
+2018-10-16,measured,measured,measured,regression on pit 50
+2018-10-17,measured,measured,measured,regression on pit 50
+2018-10-18,measured,measured,measured,regression on pit 50
+2018-10-19,measured,measured,measured,regression on pit 50
+2018-10-20,measured,measured,measured,regression on pit 50
+2018-10-21,measured,measured,measured,regression on pit 50
+2018-10-22,measured,measured,measured,regression on pit 50
+2018-10-23,measured,measured,measured,regression on pit 50
+2018-10-24,measured,measured,measured,regression on pit 50
+2018-10-25,measured,measured,measured,regression on pit 50
+2018-10-26,measured,measured,measured,regression on pit 50
+2018-10-27,measured,measured,measured,regression on pit 50
+2018-10-28,measured,measured,measured,regression on pit 50
+2018-10-29,measured,measured,measured,regression on pit 50
+2018-10-30,measured,measured,measured,regression on pit 50
+2018-10-31,measured,measured,measured,regression on pit 50
+2018-11-01,measured,measured,measured,regression on pit 50
+2018-11-02,measured,measured,measured,regression on pit 50
+2018-11-03,measured,measured,measured,regression on pit 50
+2018-11-04,measured,measured,measured,regression on pit 50
+2018-11-05,measured,measured,measured,regression on pit 50
+2018-11-06,measured,measured,measured,regression on pit 50
+2018-11-07,measured,measured,measured,regression on pit 50
+2018-11-08,measured,measured,measured,regression on pit 50
+2018-11-09,measured,measured,measured,regression on pit 50
+2018-11-10,measured,measured,measured,regression on pit 50
+2018-11-11,measured,measured,measured,regression on pit 50
+2018-11-12,measured,measured,measured,regression on pit 50
+2018-11-13,measured,measured,measured,regression on pit 50
+2018-11-14,measured,measured,measured,regression on pit 50
+2018-11-15,measured,measured,measured,regression on pit 50
+2018-11-16,measured,measured,measured,regression on pit 50
+2018-11-17,measured,measured,measured,regression on pit 50
+2018-11-18,measured,measured,measured,regression on pit 50
+2018-11-19,measured,measured,measured,regression on pit 50
+2018-11-20,measured,measured,measured,regression on pit 50
+2018-11-21,measured,measured,measured,regression on pit 50
+2018-11-22,measured,measured,measured,regression on pit 50
+2018-11-23,measured,measured,measured,regression on pit 50
+2018-11-24,measured,measured,measured,regression on pit 50
+2018-11-25,measured,measured,measured,regression on pit 50
+2018-11-26,measured,measured,measured,regression on pit 50
+2018-11-27,measured,measured,measured,regression on pit 50
+2018-11-28,measured,measured,measured,regression on pit 50
+2018-11-29,measured,measured,measured,regression on pit 50
+2018-11-30,measured,measured,measured,regression on pit 50
+2018-12-01,measured,measured,measured,regression on pit 50
+2018-12-02,measured,measured,measured,regression on pit 50
+2018-12-03,measured,measured,measured,regression on pit 50
+2018-12-04,measured,measured,measured,regression on pit 50
+2018-12-05,measured,measured,measured,regression on pit 50
+2018-12-06,measured,measured,measured,regression on pit 50
+2018-12-07,measured,measured,measured,regression on pit 50
+2018-12-08,measured,measured,measured,regression on pit 50
+2018-12-09,measured,measured,measured,regression on pit 50
+2018-12-10,measured,measured,measured,regression on pit 50
+2018-12-11,measured,measured,measured,regression on pit 50
+2018-12-12,measured,measured,measured,regression on pit 50
+2018-12-13,measured,measured,measured,regression on pit 50
+2018-12-14,measured,measured,measured,regression on pit 50
+2018-12-15,measured,measured,measured,regression on pit 50
+2018-12-16,measured,measured,measured,regression on pit 50
+2018-12-17,measured,measured,measured,regression on pit 50
+2018-12-18,measured,measured,measured,regression on pit 50
+2018-12-19,measured,measured,measured,regression on pit 50
+2018-12-20,measured,measured,measured,regression on pit 50
+2018-12-21,measured,measured,measured,regression on pit 50
+2018-12-22,measured,measured,measured,regression on pit 50
+2018-12-23,measured,measured,measured,regression on pit 50
+2018-12-24,measured,measured,measured,regression on pit 50
+2018-12-25,measured,measured,measured,regression on pit 50
+2018-12-26,measured,measured,measured,regression on pit 50
+2018-12-27,measured,measured,measured,regression on pit 50
+2018-12-28,measured,measured,measured,regression on pit 50
+2018-12-29,measured,measured,measured,regression on pit 50
+2018-12-30,measured,measured,measured,regression on pit 50
+2018-12-31,measured,measured,measured,regression on pit 50
+2019-01-01,measured,measured,measured,regression on pit 50
+2019-01-02,measured,measured,measured,regression on pit 50
+2019-01-03,measured,measured,measured,regression on pit 50
+2019-01-04,measured,measured,measured,regression on pit 50
+2019-01-05,measured,measured,measured,regression on pit 50
+2019-01-06,measured,measured,measured,regression on pit 50
+2019-01-07,measured,measured,measured,regression on pit 50
+2019-01-08,measured,measured,measured,regression on pit 50
+2019-01-09,measured,measured,measured,regression on pit 50
+2019-01-10,measured,measured,measured,regression on pit 50
+2019-01-11,measured,measured,measured,regression on pit 50
+2019-01-12,measured,measured,measured,regression on pit 50
+2019-01-13,measured,measured,measured,regression on pit 50
+2019-01-14,measured,measured,measured,regression on pit 50
+2019-01-15,measured,measured,measured,regression on pit 50
+2019-01-16,measured,measured,measured,regression on pit 50
+2019-01-17,measured,measured,measured,regression on pit 50
+2019-01-18,measured,measured,measured,regression on pit 50
+2019-01-19,measured,measured,measured,regression on pit 50
+2019-01-20,measured,measured,measured,regression on pit 50
+2019-01-21,measured,measured,measured,regression on pit 50
+2019-01-22,measured,measured,measured,regression on pit 50
+2019-01-23,measured,measured,measured,regression on pit 50
+2019-01-24,measured,measured,measured,regression on pit 50
+2019-01-25,measured,measured,measured,regression on pit 50
+2019-01-26,measured,measured,measured,regression on pit 50
+2019-01-27,measured,measured,measured,regression on pit 50
+2019-01-28,measured,measured,measured,regression on pit 50
+2019-01-29,measured,measured,measured,regression on pit 50
+2019-01-30,measured,measured,measured,regression on pit 50
+2019-01-31,measured,measured,measured,regression on pit 50
+2019-02-01,measured,measured,measured,regression on pit 50
+2019-02-02,measured,measured,measured,regression on pit 50
+2019-02-03,measured,measured,measured,regression on pit 50
+2019-02-04,measured,measured,measured,regression on pit 50
+2019-02-05,measured,measured,measured,regression on pit 50
+2019-02-06,measured,measured,measured,regression on pit 50
+2019-02-07,measured,measured,measured,regression on pit 50
+2019-02-08,measured,measured,measured,regression on pit 50
+2019-02-09,measured,measured,measured,regression on pit 50
+2019-02-10,measured,measured,measured,regression on pit 50
+2019-02-11,measured,measured,measured,regression on pit 50
+2019-02-12,measured,measured,measured,regression on pit 50
+2019-02-13,measured,measured,measured,regression on pit 50
 2019-02-14,measured,measured,measured,measured
 2019-02-15,measured,measured,measured,measured
 2019-02-16,measured,measured,measured,measured
@@ -5496,7 +5496,7 @@ Date,PAR,TSA,TSB,MB
 2020-01-17,measured,measured,measured,measured
 2020-01-18,measured,measured,measured,measured
 2020-01-19,measured,measured,measured,measured
-2020-01-20,measured,measured,measured,interpolated (gap <= 7 d)
+2020-01-20,measured,measured,measured,regression on pit 50
 2020-01-21,measured,measured,measured,measured
 2020-01-22,measured,measured,measured,measured
 2020-01-23,measured,measured,measured,measured
@@ -5507,9 +5507,9 @@ Date,PAR,TSA,TSB,MB
 2020-01-28,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-01-29,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-01-30,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-01-31,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-01-31,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-02-01,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-02-02,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-02-02,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-02-03,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-04,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-05,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
@@ -5520,17 +5520,17 @@ Date,PAR,TSA,TSB,MB
 2020-02-10,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-11,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-12,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-02-13,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-02-13,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-02-14,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-15,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-16,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-17,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-02-18,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-02-19,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-02-18,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-02-19,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-02-20,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-21,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-22,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-02-23,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-02-23,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-02-24,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-25,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-26,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
@@ -5538,7 +5538,7 @@ Date,PAR,TSA,TSB,MB
 2020-02-28,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-02-29,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-01,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-03-02,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-03-02,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-03-03,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-04,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-05,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
@@ -5555,9 +5555,9 @@ Date,PAR,TSA,TSB,MB
 2020-03-16,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-17,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-18,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-03-19,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-03-19,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-03-20,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-03-21,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-03-21,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-03-22,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-23,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-03-24,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
@@ -5585,7 +5585,7 @@ Date,PAR,TSA,TSB,MB
 2020-04-15,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-04-16,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-04-17,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-04-18,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-04-18,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-04-19,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-04-20,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-04-21,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
@@ -5601,13 +5601,13 @@ Date,PAR,TSA,TSB,MB
 2020-05-01,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-05-02,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-05-03,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-05-04,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-05-05,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-05-06,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-05-07,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-05-08,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-05-09,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
-2020-05-10,measured,measured,regression from HYY_SOIL.tsoil_B1,interpolated (gap <= 7 d)
+2020-05-04,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-05-05,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-05-06,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-05-07,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-05-08,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-05-09,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-05-10,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
 2020-05-11,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-05-12,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-05-13,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
@@ -5658,70 +5658,70 @@ Date,PAR,TSA,TSB,MB
 2020-06-27,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-06-28,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
 2020-06-29,measured,measured,regression from HYY_SOIL.tsoil_B1,measured
-2020-06-30,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-01,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-02,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-03,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-04,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-05,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-06,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-07,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-08,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-09,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-10,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-11,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-12,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-13,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-14,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-15,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-16,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-17,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-18,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-19,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-20,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-21,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-22,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-23,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-24,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-25,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-26,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-27,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-28,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-29,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-30,measured,measured,regression from HYY_SOIL.tsoil_B1,regression from HYY_SOIL.wsoil_30
-2020-07-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-25,measured,interpolated (gap <= 7 d),interpolated (gap <= 7 d),day-of-year mean
-2020-08-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-08-28,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2020-08-29,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2020-08-30,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2020-08-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-09-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
+2020-06-30,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-01,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-02,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-03,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-04,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-05,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-06,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-07,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-08,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-09,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-10,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-11,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-12,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-13,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-14,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-15,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-16,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-17,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-18,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-19,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-20,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-21,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-22,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-23,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-24,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-25,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-26,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-27,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-28,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-29,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-30,measured,measured,regression from HYY_SOIL.tsoil_B1,regression on pit 50
+2020-07-31,measured,measured,measured,regression on pit 50
+2020-08-01,measured,measured,measured,regression on pit 50
+2020-08-02,measured,measured,measured,regression on pit 50
+2020-08-03,measured,measured,measured,regression on pit 50
+2020-08-04,measured,measured,measured,regression on pit 50
+2020-08-05,measured,measured,measured,regression on pit 50
+2020-08-06,measured,measured,measured,regression on pit 50
+2020-08-07,measured,measured,measured,regression on pit 50
+2020-08-08,measured,measured,measured,regression on pit 50
+2020-08-09,measured,measured,measured,regression on pit 50
+2020-08-10,measured,measured,measured,regression on pit 50
+2020-08-11,measured,measured,measured,regression on pit 50
+2020-08-12,measured,measured,measured,regression on pit 50
+2020-08-13,measured,measured,measured,regression on pit 50
+2020-08-14,measured,measured,measured,regression on pit 50
+2020-08-15,measured,measured,measured,regression on pit 50
+2020-08-16,measured,measured,measured,regression on pit 50
+2020-08-17,measured,measured,measured,regression on pit 50
+2020-08-18,measured,measured,measured,regression on pit 50
+2020-08-19,measured,measured,measured,regression on pit 50
+2020-08-20,measured,measured,measured,regression on pit 50
+2020-08-21,measured,measured,measured,regression on pit 50
+2020-08-22,measured,measured,measured,regression on pit 50
+2020-08-23,measured,measured,measured,regression on pit 50
+2020-08-24,measured,measured,measured,regression on pit 50
+2020-08-25,measured,interpolated (gap <= 7 d),interpolated (gap <= 7 d),regression on pit 50
+2020-08-26,measured,measured,measured,regression on pit 50
+2020-08-27,measured,measured,measured,regression on pit 50
+2020-08-28,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2020-08-29,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2020-08-30,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2020-08-31,measured,measured,measured,regression on pit 50
+2020-09-01,measured,measured,measured,regression on pit 50
 2020-09-02,measured,regression from HYY_SOIL.tsoil_A,measured,measured
 2020-09-03,measured,measured,measured,measured
 2020-09-04,measured,measured,measured,measured
@@ -5828,19 +5828,19 @@ Date,PAR,TSA,TSB,MB
 2020-12-14,measured,measured,measured,measured
 2020-12-15,measured,measured,measured,measured
 2020-12-16,measured,measured,measured,measured
-2020-12-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2020-12-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
+2020-12-17,measured,measured,measured,regression on pit 50
+2020-12-18,measured,measured,measured,regression on pit 50
+2020-12-19,measured,measured,measured,regression on pit 50
+2020-12-20,measured,measured,measured,regression on pit 50
+2020-12-21,measured,measured,measured,regression on pit 50
+2020-12-22,measured,measured,measured,regression on pit 50
+2020-12-23,measured,measured,measured,regression on pit 50
+2020-12-24,measured,measured,measured,regression on pit 50
+2020-12-25,measured,measured,measured,regression on pit 50
+2020-12-26,measured,measured,measured,regression on pit 50
+2020-12-27,measured,measured,measured,regression on pit 50
+2020-12-28,measured,measured,measured,regression on pit 50
+2020-12-29,measured,measured,measured,regression on pit 50
 2020-12-30,measured,measured,measured,measured
 2020-12-31,measured,measured,measured,measured
 2021-01-01,measured,measured,measured,measured
@@ -5922,7 +5922,7 @@ Date,PAR,TSA,TSB,MB
 2021-03-18,measured,measured,measured,measured
 2021-03-19,measured,measured,measured,measured
 2021-03-20,measured,measured,measured,measured
-2021-03-21,measured,measured,measured,interpolated (gap <= 7 d)
+2021-03-21,measured,measured,measured,regression on pit 50
 2021-03-22,measured,measured,measured,measured
 2021-03-23,measured,measured,measured,measured
 2021-03-24,measured,measured,measured,measured
@@ -5991,950 +5991,950 @@ Date,PAR,TSA,TSB,MB
 2021-05-26,measured,measured,measured,measured
 2021-05-27,measured,measured,measured,measured
 2021-05-28,measured,measured,measured,measured
-2021-05-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-05-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-05-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-06-29,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2021-06-30,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2021-07-01,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2021-07-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-07-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-08-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-09-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-10-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-11-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2021-12-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-01-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-02-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-26,interpolated (linear),measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-27,interpolated (linear),measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-28,interpolated (linear),measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-29,interpolated (linear),measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-30,interpolated (linear),measured,measured,regression from HYY_SOIL.wsoil_30
-2022-03-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-04-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-11,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2022-05-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-05-31,measured,regression from HYY_SOIL.tsoil_A,measured,day-of-year mean
-2022-06-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-06-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-07-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-08-31,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-11,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-12,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-13,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-14,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-15,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-16,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-17,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-18,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-19,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-20,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-21,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-22,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-23,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-24,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-25,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-26,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-27,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-28,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-29,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-09-30,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-01,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-02,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-03,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-04,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-05,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-06,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-07,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-08,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-09,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-10,measured,measured,measured,regression from HYY_SOIL.wsoil_30
-2022-10-11,measured,measured,measured,measured
-2022-10-12,measured,measured,measured,measured
-2022-10-13,measured,measured,measured,measured
-2022-10-14,measured,measured,measured,measured
-2022-10-15,measured,measured,measured,measured
-2022-10-16,measured,measured,measured,measured
-2022-10-17,measured,measured,measured,measured
-2022-10-18,measured,measured,measured,measured
-2022-10-19,measured,measured,measured,measured
-2022-10-20,measured,measured,measured,measured
-2022-10-21,measured,measured,measured,measured
-2022-10-22,measured,measured,measured,measured
-2022-10-23,measured,measured,measured,measured
-2022-10-24,measured,measured,measured,measured
-2022-10-25,measured,measured,measured,measured
-2022-10-26,measured,measured,measured,measured
-2022-10-27,measured,measured,measured,measured
-2022-10-28,measured,measured,measured,measured
-2022-10-29,measured,measured,measured,measured
-2022-10-30,measured,measured,measured,measured
-2022-10-31,measured,measured,measured,measured
-2022-11-01,measured,measured,measured,measured
-2022-11-02,measured,measured,measured,measured
-2022-11-03,measured,measured,measured,measured
-2022-11-04,measured,measured,measured,measured
-2022-11-05,measured,measured,measured,measured
-2022-11-06,measured,measured,measured,measured
-2022-11-07,measured,measured,measured,measured
-2022-11-08,measured,measured,measured,measured
-2022-11-09,measured,measured,measured,measured
-2022-11-10,measured,measured,measured,measured
-2022-11-11,measured,measured,measured,measured
-2022-11-12,measured,measured,measured,measured
-2022-11-13,measured,measured,measured,measured
-2022-11-14,measured,measured,measured,measured
-2022-11-15,measured,measured,measured,measured
-2022-11-16,measured,measured,measured,measured
-2022-11-17,measured,measured,measured,measured
-2022-11-18,measured,measured,measured,measured
-2022-11-19,measured,measured,measured,measured
-2022-11-20,measured,measured,measured,measured
-2022-11-21,measured,measured,measured,measured
-2022-11-22,measured,measured,measured,measured
-2022-11-23,measured,measured,measured,measured
-2022-11-24,measured,measured,measured,measured
-2022-11-25,measured,measured,measured,measured
-2022-11-26,measured,measured,measured,measured
-2022-11-27,measured,measured,measured,measured
-2022-11-28,measured,measured,measured,measured
-2022-11-29,measured,measured,measured,measured
-2022-11-30,measured,measured,measured,measured
-2022-12-01,measured,measured,measured,measured
-2022-12-02,measured,measured,measured,measured
-2022-12-03,measured,measured,measured,measured
-2022-12-04,measured,measured,measured,measured
-2022-12-05,measured,measured,measured,measured
-2022-12-06,measured,measured,measured,measured
-2022-12-07,measured,measured,measured,measured
-2022-12-08,measured,measured,measured,measured
-2022-12-09,measured,measured,measured,measured
-2022-12-10,measured,measured,measured,measured
-2022-12-11,measured,measured,measured,measured
-2022-12-12,measured,measured,measured,measured
-2022-12-13,measured,measured,measured,measured
-2022-12-14,measured,measured,measured,measured
-2022-12-15,measured,measured,measured,measured
-2022-12-16,measured,measured,measured,measured
-2022-12-17,measured,measured,measured,measured
-2022-12-18,measured,measured,measured,measured
-2022-12-19,measured,measured,measured,measured
-2022-12-20,measured,measured,measured,measured
-2022-12-21,measured,measured,measured,measured
-2022-12-22,measured,measured,measured,measured
-2022-12-23,measured,measured,measured,measured
-2022-12-24,measured,measured,measured,measured
-2022-12-25,measured,measured,measured,measured
-2022-12-26,measured,measured,measured,measured
-2022-12-27,measured,measured,measured,measured
-2022-12-28,measured,measured,measured,measured
-2022-12-29,measured,measured,measured,measured
-2022-12-30,measured,measured,measured,measured
-2022-12-31,measured,measured,measured,measured
-2023-01-01,measured,measured,measured,measured
-2023-01-02,measured,measured,measured,measured
-2023-01-03,measured,measured,measured,measured
-2023-01-04,measured,measured,measured,measured
-2023-01-05,measured,measured,measured,measured
-2023-01-06,measured,measured,measured,measured
-2023-01-07,measured,measured,measured,measured
-2023-01-08,measured,measured,measured,measured
-2023-01-09,measured,measured,measured,measured
-2023-01-10,measured,measured,measured,measured
-2023-01-11,measured,measured,measured,measured
-2023-01-12,measured,measured,measured,measured
-2023-01-13,measured,measured,measured,measured
-2023-01-14,measured,measured,measured,measured
-2023-01-15,measured,measured,measured,measured
-2023-01-16,measured,measured,measured,measured
-2023-01-17,measured,measured,measured,measured
-2023-01-18,measured,measured,measured,measured
-2023-01-19,measured,measured,measured,measured
-2023-01-20,measured,measured,measured,measured
-2023-01-21,measured,measured,measured,measured
-2023-01-22,measured,measured,measured,measured
-2023-01-23,measured,measured,measured,measured
-2023-01-24,measured,measured,measured,measured
-2023-01-25,measured,measured,measured,measured
-2023-01-26,measured,measured,measured,measured
-2023-01-27,measured,measured,measured,measured
-2023-01-28,measured,measured,measured,measured
-2023-01-29,measured,measured,measured,measured
-2023-01-30,measured,measured,measured,measured
-2023-01-31,measured,measured,measured,measured
-2023-02-01,measured,measured,measured,measured
-2023-02-02,measured,measured,measured,measured
-2023-02-03,measured,measured,measured,measured
-2023-02-04,measured,measured,measured,measured
-2023-02-05,measured,measured,measured,measured
-2023-02-06,measured,measured,measured,measured
-2023-02-07,measured,measured,measured,measured
-2023-02-08,measured,measured,measured,measured
-2023-02-09,measured,measured,measured,measured
-2023-02-10,measured,measured,measured,measured
-2023-02-11,measured,measured,measured,measured
-2023-02-12,measured,measured,measured,measured
-2023-02-13,measured,measured,measured,measured
-2023-02-14,measured,measured,measured,measured
-2023-02-15,measured,measured,measured,measured
-2023-02-16,measured,measured,measured,measured
-2023-02-17,measured,measured,measured,measured
-2023-02-18,measured,measured,measured,measured
-2023-02-19,measured,measured,measured,measured
-2023-02-20,measured,measured,measured,measured
-2023-02-21,measured,measured,measured,measured
-2023-02-22,measured,measured,measured,measured
-2023-02-23,measured,measured,measured,measured
-2023-02-24,measured,measured,measured,measured
-2023-02-25,measured,measured,measured,measured
-2023-02-26,measured,measured,measured,measured
-2023-02-27,measured,measured,measured,measured
-2023-02-28,measured,measured,measured,measured
-2023-03-01,measured,measured,measured,measured
-2023-03-02,measured,measured,measured,measured
-2023-03-03,measured,measured,measured,measured
-2023-03-04,measured,measured,measured,measured
-2023-03-05,measured,measured,measured,measured
-2023-03-06,measured,measured,measured,measured
-2023-03-07,measured,measured,measured,measured
-2023-03-08,measured,measured,measured,measured
-2023-03-09,measured,measured,measured,measured
-2023-03-10,measured,measured,measured,measured
-2023-03-11,measured,measured,measured,measured
-2023-03-12,measured,measured,measured,measured
-2023-03-13,measured,measured,measured,measured
-2023-03-14,measured,measured,measured,measured
-2023-03-15,measured,measured,measured,measured
-2023-03-16,measured,measured,measured,measured
-2023-03-17,measured,measured,measured,measured
-2023-03-18,measured,measured,measured,measured
-2023-03-19,measured,measured,measured,measured
-2023-03-20,measured,measured,measured,measured
-2023-03-21,measured,measured,measured,measured
-2023-03-22,measured,measured,measured,measured
-2023-03-23,measured,measured,measured,measured
-2023-03-24,measured,measured,measured,measured
-2023-03-25,measured,measured,measured,measured
-2023-03-26,measured,measured,measured,measured
-2023-03-27,measured,measured,measured,measured
-2023-03-28,measured,measured,measured,measured
-2023-03-29,measured,measured,measured,measured
-2023-03-30,measured,measured,measured,measured
-2023-03-31,measured,measured,measured,measured
-2023-04-01,measured,measured,measured,measured
-2023-04-02,measured,measured,measured,measured
-2023-04-03,measured,measured,measured,interpolated (gap <= 7 d)
-2023-04-04,measured,measured,measured,interpolated (gap <= 7 d)
-2023-04-05,measured,measured,measured,measured
-2023-04-06,measured,measured,measured,measured
-2023-04-07,measured,measured,measured,measured
-2023-04-08,measured,measured,measured,measured
-2023-04-09,measured,measured,measured,measured
-2023-04-10,measured,measured,measured,measured
-2023-04-11,measured,measured,measured,measured
-2023-04-12,measured,measured,measured,interpolated (gap <= 7 d)
-2023-04-13,measured,measured,measured,measured
-2023-04-14,measured,measured,measured,measured
-2023-04-15,measured,measured,measured,measured
-2023-04-16,measured,measured,measured,measured
-2023-04-17,measured,measured,measured,measured
-2023-04-18,measured,measured,measured,measured
-2023-04-19,measured,measured,measured,measured
-2023-04-20,measured,measured,measured,measured
-2023-04-21,measured,measured,measured,measured
-2023-04-22,measured,measured,measured,measured
-2023-04-23,measured,measured,measured,measured
-2023-04-24,measured,measured,measured,measured
-2023-04-25,measured,measured,measured,measured
-2023-04-26,measured,measured,measured,measured
-2023-04-27,measured,measured,measured,measured
-2023-04-28,measured,measured,measured,measured
-2023-04-29,measured,measured,measured,measured
-2023-04-30,measured,measured,measured,measured
-2023-05-01,measured,measured,measured,measured
-2023-05-02,measured,measured,measured,measured
-2023-05-03,measured,measured,measured,measured
-2023-05-04,measured,measured,measured,measured
-2023-05-05,measured,measured,measured,measured
-2023-05-06,measured,measured,measured,measured
-2023-05-07,measured,measured,measured,measured
-2023-05-08,measured,measured,measured,measured
-2023-05-09,measured,measured,measured,measured
-2023-05-10,measured,measured,measured,measured
-2023-05-11,measured,measured,measured,measured
-2023-05-12,measured,measured,measured,measured
-2023-05-13,measured,measured,measured,measured
-2023-05-14,measured,measured,measured,measured
-2023-05-15,measured,measured,measured,measured
-2023-05-16,measured,measured,measured,measured
-2023-05-17,measured,measured,measured,measured
-2023-05-18,measured,measured,measured,measured
-2023-05-19,measured,measured,measured,measured
-2023-05-20,measured,measured,measured,measured
-2023-05-21,measured,measured,measured,measured
-2023-05-22,measured,measured,measured,measured
-2023-05-23,measured,measured,measured,measured
-2023-05-24,measured,measured,measured,measured
-2023-05-25,measured,measured,measured,measured
-2023-05-26,measured,measured,measured,measured
-2023-05-27,measured,measured,measured,measured
-2023-05-28,measured,measured,measured,measured
-2023-05-29,measured,measured,measured,measured
-2023-05-30,measured,measured,measured,measured
-2023-05-31,measured,measured,measured,measured
-2023-06-01,measured,measured,measured,measured
-2023-06-02,measured,measured,measured,measured
-2023-06-03,measured,measured,measured,measured
-2023-06-04,measured,measured,measured,measured
-2023-06-05,measured,measured,measured,measured
-2023-06-06,measured,measured,measured,measured
-2023-06-07,measured,measured,measured,measured
-2023-06-08,measured,measured,measured,interpolated (gap <= 7 d)
-2023-06-09,measured,measured,measured,interpolated (gap <= 7 d)
-2023-06-10,measured,measured,measured,interpolated (gap <= 7 d)
-2023-06-11,measured,measured,measured,interpolated (gap <= 7 d)
-2023-06-12,measured,measured,measured,measured
-2023-06-13,measured,measured,measured,measured
-2023-06-14,measured,measured,measured,measured
-2023-06-15,measured,measured,measured,measured
-2023-06-16,measured,measured,measured,measured
-2023-06-17,measured,measured,measured,measured
-2023-06-18,measured,measured,measured,measured
-2023-06-19,measured,measured,measured,measured
-2023-06-20,measured,measured,measured,measured
-2023-06-21,measured,measured,measured,measured
-2023-06-22,measured,measured,measured,measured
-2023-06-23,measured,measured,measured,measured
-2023-06-24,measured,measured,measured,measured
-2023-06-25,measured,measured,measured,measured
-2023-06-26,measured,measured,measured,measured
-2023-06-27,measured,measured,measured,measured
-2023-06-28,measured,measured,measured,measured
-2023-06-29,measured,measured,measured,measured
-2023-06-30,measured,measured,measured,measured
-2023-07-01,measured,measured,measured,measured
-2023-07-02,measured,measured,measured,measured
-2023-07-03,measured,measured,measured,measured
-2023-07-04,measured,measured,measured,measured
-2023-07-05,measured,measured,measured,measured
-2023-07-06,measured,measured,measured,measured
-2023-07-07,measured,measured,measured,measured
-2023-07-08,measured,measured,measured,measured
-2023-07-09,measured,measured,measured,measured
-2023-07-10,measured,measured,measured,measured
-2023-07-11,measured,measured,measured,measured
-2023-07-12,measured,measured,measured,measured
-2023-07-13,measured,measured,measured,measured
-2023-07-14,measured,measured,measured,measured
-2023-07-15,measured,measured,measured,measured
-2023-07-16,measured,measured,measured,measured
-2023-07-17,measured,measured,measured,measured
-2023-07-18,measured,measured,measured,measured
-2023-07-19,measured,measured,measured,measured
-2023-07-20,measured,measured,measured,measured
-2023-07-21,measured,measured,measured,measured
-2023-07-22,measured,measured,measured,measured
-2023-07-23,measured,measured,measured,measured
-2023-07-24,measured,measured,measured,measured
-2023-07-25,measured,measured,measured,measured
-2023-07-26,measured,measured,measured,measured
-2023-07-27,measured,measured,measured,measured
-2023-07-28,measured,measured,measured,measured
-2023-07-29,measured,measured,measured,measured
-2023-07-30,measured,measured,measured,measured
-2023-07-31,measured,measured,measured,measured
-2023-08-01,measured,measured,measured,measured
-2023-08-02,measured,measured,measured,measured
-2023-08-03,measured,measured,measured,measured
-2023-08-04,measured,measured,measured,measured
-2023-08-05,measured,measured,measured,measured
-2023-08-06,measured,measured,measured,measured
-2023-08-07,measured,measured,measured,measured
-2023-08-08,measured,measured,measured,measured
-2023-08-09,measured,measured,measured,measured
-2023-08-10,measured,measured,measured,measured
-2023-08-11,measured,measured,measured,measured
-2023-08-12,measured,measured,measured,measured
-2023-08-13,measured,measured,measured,measured
-2023-08-14,measured,measured,measured,measured
-2023-08-15,measured,measured,measured,measured
-2023-08-16,measured,measured,measured,measured
-2023-08-17,measured,measured,measured,measured
-2023-08-18,measured,measured,measured,measured
-2023-08-19,measured,measured,measured,measured
-2023-08-20,measured,measured,measured,measured
-2023-08-21,measured,measured,measured,measured
-2023-08-22,measured,measured,measured,measured
-2023-08-23,measured,measured,measured,measured
-2023-08-24,measured,measured,measured,measured
-2023-08-25,measured,measured,measured,measured
-2023-08-26,measured,measured,measured,measured
-2023-08-27,measured,measured,measured,measured
-2023-08-28,measured,measured,measured,measured
-2023-08-29,measured,measured,measured,measured
-2023-08-30,measured,measured,measured,measured
-2023-08-31,measured,measured,measured,measured
-2023-09-01,measured,measured,measured,measured
-2023-09-02,measured,measured,measured,measured
-2023-09-03,measured,measured,measured,measured
-2023-09-04,measured,measured,measured,measured
-2023-09-05,measured,measured,measured,measured
-2023-09-06,measured,measured,measured,measured
-2023-09-07,measured,measured,measured,measured
-2023-09-08,measured,measured,measured,measured
-2023-09-09,measured,measured,measured,measured
-2023-09-10,measured,measured,measured,measured
-2023-09-11,measured,measured,measured,measured
-2023-09-12,measured,measured,measured,measured
-2023-09-13,measured,measured,measured,measured
-2023-09-14,measured,measured,measured,measured
-2023-09-15,measured,measured,measured,measured
-2023-09-16,measured,measured,measured,measured
-2023-09-17,measured,measured,measured,measured
-2023-09-18,measured,measured,measured,measured
-2023-09-19,measured,measured,measured,measured
-2023-09-20,measured,measured,measured,measured
-2023-09-21,measured,measured,measured,measured
-2023-09-22,measured,measured,measured,measured
-2023-09-23,measured,measured,measured,measured
-2023-09-24,measured,measured,measured,measured
-2023-09-25,measured,measured,measured,measured
-2023-09-26,measured,measured,measured,measured
-2023-09-27,measured,measured,measured,measured
-2023-09-28,measured,measured,measured,measured
-2023-09-29,measured,measured,measured,measured
-2023-09-30,measured,measured,measured,measured
-2023-10-01,measured,measured,measured,measured
-2023-10-02,measured,measured,measured,measured
-2023-10-03,measured,measured,measured,measured
-2023-10-04,measured,measured,measured,measured
-2023-10-05,measured,measured,measured,measured
-2023-10-06,measured,measured,measured,measured
-2023-10-07,measured,measured,measured,measured
-2023-10-08,measured,measured,measured,measured
-2023-10-09,measured,measured,measured,measured
-2023-10-10,measured,measured,measured,measured
-2023-10-11,measured,measured,measured,measured
-2023-10-12,measured,measured,measured,measured
-2023-10-13,measured,measured,measured,measured
-2023-10-14,measured,measured,measured,measured
-2023-10-15,measured,measured,measured,measured
-2023-10-16,measured,measured,measured,measured
-2023-10-17,measured,measured,measured,measured
-2023-10-18,measured,measured,measured,measured
-2023-10-19,measured,measured,measured,measured
-2023-10-20,measured,measured,measured,measured
-2023-10-21,measured,measured,measured,measured
-2023-10-22,measured,measured,measured,measured
-2023-10-23,measured,measured,measured,measured
-2023-10-24,measured,measured,measured,measured
-2023-10-25,measured,measured,measured,measured
-2023-10-26,measured,measured,measured,measured
-2023-10-27,measured,measured,measured,measured
-2023-10-28,measured,measured,measured,measured
-2023-10-29,measured,measured,measured,measured
-2023-10-30,measured,measured,measured,measured
-2023-10-31,measured,measured,measured,measured
-2023-11-01,measured,measured,measured,measured
-2023-11-02,measured,measured,measured,measured
-2023-11-03,measured,measured,measured,measured
-2023-11-04,measured,measured,measured,measured
-2023-11-05,measured,measured,measured,measured
-2023-11-06,measured,measured,measured,measured
-2023-11-07,measured,measured,measured,measured
-2023-11-08,measured,measured,measured,measured
-2023-11-09,measured,measured,measured,measured
-2023-11-10,measured,measured,measured,measured
-2023-11-11,measured,measured,measured,measured
-2023-11-12,measured,measured,measured,measured
-2023-11-13,measured,measured,measured,measured
-2023-11-14,measured,measured,measured,measured
-2023-11-15,measured,measured,measured,measured
-2023-11-16,measured,measured,measured,measured
-2023-11-17,measured,measured,measured,measured
-2023-11-18,measured,measured,measured,measured
-2023-11-19,measured,measured,measured,measured
-2023-11-20,measured,measured,measured,measured
-2023-11-21,measured,measured,measured,measured
-2023-11-22,interpolated (linear),measured,measured,measured
-2023-11-23,measured,measured,measured,measured
-2023-11-24,measured,measured,measured,measured
-2023-11-25,measured,measured,measured,measured
-2023-11-26,measured,measured,measured,measured
-2023-11-27,measured,measured,measured,measured
-2023-11-28,measured,measured,measured,measured
-2023-11-29,measured,measured,measured,measured
-2023-11-30,measured,measured,measured,measured
-2023-12-01,measured,measured,measured,measured
-2023-12-02,measured,measured,measured,measured
-2023-12-03,measured,measured,measured,measured
-2023-12-04,measured,measured,measured,measured
-2023-12-05,measured,measured,measured,measured
-2023-12-06,measured,measured,measured,measured
-2023-12-07,measured,measured,measured,measured
-2023-12-08,measured,measured,measured,measured
-2023-12-09,measured,measured,measured,measured
-2023-12-10,measured,measured,measured,measured
-2023-12-11,measured,measured,measured,measured
-2023-12-12,measured,measured,measured,measured
-2023-12-13,measured,measured,measured,measured
-2023-12-14,measured,measured,measured,measured
-2023-12-15,measured,measured,measured,measured
-2023-12-16,measured,measured,measured,measured
-2023-12-17,measured,measured,measured,measured
-2023-12-18,measured,measured,measured,measured
-2023-12-19,measured,measured,measured,measured
-2023-12-20,measured,measured,measured,measured
-2023-12-21,measured,measured,measured,measured
-2023-12-22,measured,measured,measured,measured
-2023-12-23,measured,measured,measured,measured
-2023-12-24,measured,measured,measured,measured
-2023-12-25,measured,measured,measured,measured
-2023-12-26,measured,measured,measured,measured
-2023-12-27,measured,measured,measured,measured
-2023-12-28,measured,measured,measured,measured
-2023-12-29,measured,measured,measured,measured
-2023-12-30,measured,measured,measured,measured
-2023-12-31,measured,measured,measured,measured
+2021-05-29,measured,measured,measured,regression on pit 50
+2021-05-30,measured,measured,measured,regression on pit 50
+2021-05-31,measured,measured,measured,regression on pit 50
+2021-06-01,measured,measured,measured,regression on pit 50
+2021-06-02,measured,measured,measured,regression on pit 50
+2021-06-03,measured,measured,measured,regression on pit 50
+2021-06-04,measured,measured,measured,regression on pit 50
+2021-06-05,measured,measured,measured,regression on pit 50
+2021-06-06,measured,measured,measured,regression on pit 50
+2021-06-07,measured,measured,measured,regression on pit 50
+2021-06-08,measured,measured,measured,regression on pit 50
+2021-06-09,measured,measured,measured,regression on pit 50
+2021-06-10,measured,measured,measured,regression on pit 50
+2021-06-11,measured,measured,measured,regression on pit 50
+2021-06-12,measured,measured,measured,regression on pit 50
+2021-06-13,measured,measured,measured,regression on pit 50
+2021-06-14,measured,measured,measured,regression on pit 50
+2021-06-15,measured,measured,measured,regression on pit 50
+2021-06-16,measured,measured,measured,regression on pit 50
+2021-06-17,measured,measured,measured,regression on pit 50
+2021-06-18,measured,measured,measured,regression on pit 50
+2021-06-19,measured,measured,measured,regression on pit 50
+2021-06-20,measured,measured,measured,regression on pit 50
+2021-06-21,measured,measured,measured,regression on pit 50
+2021-06-22,measured,measured,measured,regression on pit 50
+2021-06-23,measured,measured,measured,regression on pit 50
+2021-06-24,measured,measured,measured,regression on pit 50
+2021-06-25,measured,measured,measured,regression on pit 50
+2021-06-26,measured,measured,measured,regression on pit 50
+2021-06-27,measured,measured,measured,regression on pit 50
+2021-06-28,measured,measured,measured,regression on pit 50
+2021-06-29,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2021-06-30,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2021-07-01,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2021-07-02,measured,measured,measured,regression on pit 50
+2021-07-03,measured,measured,measured,regression on pit 50
+2021-07-04,measured,measured,measured,regression on pit 50
+2021-07-05,measured,measured,measured,regression on pit 50
+2021-07-06,measured,measured,measured,regression on pit 50
+2021-07-07,measured,measured,measured,regression on pit 50
+2021-07-08,measured,measured,measured,regression on pit 50
+2021-07-09,measured,measured,measured,regression on pit 50
+2021-07-10,measured,measured,measured,regression on pit 50
+2021-07-11,measured,measured,measured,regression on pit 50
+2021-07-12,measured,measured,measured,regression on pit 50
+2021-07-13,measured,measured,measured,regression on pit 50
+2021-07-14,measured,measured,measured,regression on pit 50
+2021-07-15,measured,measured,measured,regression on pit 50
+2021-07-16,measured,measured,measured,regression on pit 50
+2021-07-17,measured,measured,measured,regression on pit 50
+2021-07-18,measured,measured,measured,regression on pit 50
+2021-07-19,measured,measured,measured,regression on pit 50
+2021-07-20,measured,measured,measured,regression on pit 50
+2021-07-21,measured,measured,measured,regression on pit 50
+2021-07-22,measured,measured,measured,regression on pit 50
+2021-07-23,measured,measured,measured,regression on pit 50
+2021-07-24,measured,measured,measured,regression on pit 50
+2021-07-25,measured,measured,measured,regression on pit 50
+2021-07-26,measured,measured,measured,regression on pit 50
+2021-07-27,measured,measured,measured,regression on pit 50
+2021-07-28,measured,measured,measured,regression on pit 50
+2021-07-29,measured,measured,measured,regression on pit 50
+2021-07-30,measured,measured,measured,regression on pit 50
+2021-07-31,measured,measured,measured,regression on pit 50
+2021-08-01,measured,measured,measured,regression on pit 50
+2021-08-02,measured,measured,measured,regression on pit 50
+2021-08-03,measured,measured,measured,regression on pit 50
+2021-08-04,measured,measured,measured,regression on pit 50
+2021-08-05,measured,measured,measured,regression on pit 50
+2021-08-06,measured,measured,measured,regression on pit 50
+2021-08-07,measured,measured,measured,regression on pit 50
+2021-08-08,measured,measured,measured,regression on pit 50
+2021-08-09,measured,measured,measured,regression on pit 50
+2021-08-10,measured,measured,measured,regression on pit 50
+2021-08-11,measured,measured,measured,regression on pit 50
+2021-08-12,measured,measured,measured,regression on pit 50
+2021-08-13,measured,measured,measured,regression on pit 50
+2021-08-14,measured,measured,measured,regression on pit 50
+2021-08-15,measured,measured,measured,regression on pit 50
+2021-08-16,measured,measured,measured,regression on pit 50
+2021-08-17,measured,measured,measured,regression on pit 50
+2021-08-18,measured,measured,measured,regression on pit 50
+2021-08-19,measured,measured,measured,regression on pit 50
+2021-08-20,measured,measured,measured,regression on pit 50
+2021-08-21,measured,measured,measured,regression on pit 50
+2021-08-22,measured,measured,measured,regression on pit 50
+2021-08-23,measured,measured,measured,regression on pit 50
+2021-08-24,measured,measured,measured,regression on pit 50
+2021-08-25,measured,measured,measured,regression on pit 50
+2021-08-26,measured,measured,measured,regression on pit 50
+2021-08-27,measured,measured,measured,regression on pit 50
+2021-08-28,measured,measured,measured,regression on pit 50
+2021-08-29,measured,measured,measured,regression on pit 50
+2021-08-30,measured,measured,measured,regression on pit 50
+2021-08-31,measured,measured,measured,regression on pit 50
+2021-09-01,measured,measured,measured,regression on pit 50
+2021-09-02,measured,measured,measured,regression on pit 50
+2021-09-03,measured,measured,measured,regression on pit 50
+2021-09-04,measured,measured,measured,regression on pit 50
+2021-09-05,measured,measured,measured,regression on pit 50
+2021-09-06,measured,measured,measured,regression on pit 50
+2021-09-07,measured,measured,measured,regression on pit 50
+2021-09-08,measured,measured,measured,regression on pit 50
+2021-09-09,measured,measured,measured,regression on pit 50
+2021-09-10,measured,measured,measured,regression on pit 50
+2021-09-11,measured,measured,measured,regression on pit 50
+2021-09-12,measured,measured,measured,regression on pit 50
+2021-09-13,measured,measured,measured,regression on pit 50
+2021-09-14,measured,measured,measured,regression on pit 50
+2021-09-15,measured,measured,measured,regression on pit 50
+2021-09-16,measured,measured,measured,regression on pit 50
+2021-09-17,measured,measured,measured,regression on pit 50
+2021-09-18,measured,measured,measured,regression on pit 50
+2021-09-19,measured,measured,measured,regression on pit 50
+2021-09-20,measured,measured,measured,regression on pit 50
+2021-09-21,measured,measured,measured,regression on pit 50
+2021-09-22,measured,measured,measured,regression on pit 50
+2021-09-23,measured,measured,measured,regression on pit 50
+2021-09-24,measured,measured,measured,regression on pit 50
+2021-09-25,measured,measured,measured,regression on pit 50
+2021-09-26,measured,measured,measured,regression on pit 50
+2021-09-27,measured,measured,measured,regression on pit 50
+2021-09-28,measured,measured,measured,regression on pit 50
+2021-09-29,measured,measured,measured,regression on pit 50
+2021-09-30,measured,measured,measured,regression on pit 50
+2021-10-01,measured,measured,measured,regression on pit 50
+2021-10-02,measured,measured,measured,regression on pit 50
+2021-10-03,measured,measured,measured,regression on pit 50
+2021-10-04,measured,measured,measured,regression on pit 50
+2021-10-05,measured,measured,measured,regression on pit 50
+2021-10-06,measured,measured,measured,regression on pit 50
+2021-10-07,measured,measured,measured,regression on pit 50
+2021-10-08,measured,measured,measured,regression on pit 50
+2021-10-09,measured,measured,measured,regression on pit 50
+2021-10-10,measured,measured,measured,regression on pit 50
+2021-10-11,measured,measured,measured,regression on pit 50
+2021-10-12,measured,measured,measured,regression on pit 50
+2021-10-13,measured,measured,measured,regression on pit 50
+2021-10-14,measured,measured,measured,regression on pit 50
+2021-10-15,measured,measured,measured,regression on pit 50
+2021-10-16,measured,measured,measured,regression on pit 50
+2021-10-17,measured,measured,measured,regression on pit 50
+2021-10-18,measured,measured,measured,regression on pit 50
+2021-10-19,measured,measured,measured,regression on pit 50
+2021-10-20,measured,measured,measured,regression on pit 50
+2021-10-21,measured,measured,measured,regression on pit 50
+2021-10-22,measured,measured,measured,regression on pit 50
+2021-10-23,measured,measured,measured,regression on pit 50
+2021-10-24,measured,measured,measured,regression on pit 50
+2021-10-25,measured,measured,measured,regression on pit 50
+2021-10-26,measured,measured,measured,regression on pit 50
+2021-10-27,measured,measured,measured,regression on pit 50
+2021-10-28,measured,measured,measured,regression on pit 50
+2021-10-29,measured,measured,measured,regression on pit 50
+2021-10-30,measured,measured,measured,regression on pit 50
+2021-10-31,measured,measured,measured,regression on pit 50
+2021-11-01,measured,measured,measured,regression on pit 50
+2021-11-02,measured,measured,measured,regression on pit 50
+2021-11-03,measured,measured,measured,regression on pit 50
+2021-11-04,measured,measured,measured,regression on pit 50
+2021-11-05,measured,measured,measured,regression on pit 50
+2021-11-06,measured,measured,measured,regression on pit 50
+2021-11-07,measured,measured,measured,regression on pit 50
+2021-11-08,measured,measured,measured,regression on pit 50
+2021-11-09,measured,measured,measured,regression on pit 50
+2021-11-10,measured,measured,measured,regression on pit 50
+2021-11-11,measured,measured,measured,regression on pit 50
+2021-11-12,measured,measured,measured,regression on pit 50
+2021-11-13,measured,measured,measured,regression on pit 50
+2021-11-14,measured,measured,measured,regression on pit 50
+2021-11-15,measured,measured,measured,regression on pit 50
+2021-11-16,measured,measured,measured,regression on pit 50
+2021-11-17,measured,measured,measured,regression on pit 50
+2021-11-18,measured,measured,measured,regression on pit 50
+2021-11-19,measured,measured,measured,regression on pit 50
+2021-11-20,measured,measured,measured,regression on pit 50
+2021-11-21,measured,measured,measured,regression on pit 50
+2021-11-22,measured,measured,measured,regression on pit 50
+2021-11-23,measured,measured,measured,regression on pit 50
+2021-11-24,measured,measured,measured,regression on pit 50
+2021-11-25,measured,measured,measured,regression on pit 50
+2021-11-26,measured,measured,measured,regression on pit 50
+2021-11-27,measured,measured,measured,regression on pit 50
+2021-11-28,measured,measured,measured,regression on pit 50
+2021-11-29,measured,measured,measured,regression on pit 50
+2021-11-30,measured,measured,measured,regression on pit 50
+2021-12-01,measured,measured,measured,regression on pit 50
+2021-12-02,measured,measured,measured,regression on pit 50
+2021-12-03,measured,measured,measured,regression on pit 50
+2021-12-04,measured,measured,measured,regression on pit 50
+2021-12-05,measured,measured,measured,regression on pit 50
+2021-12-06,measured,measured,measured,regression on pit 50
+2021-12-07,measured,measured,measured,regression on pit 50
+2021-12-08,measured,measured,measured,regression on pit 50
+2021-12-09,measured,measured,measured,regression on pit 50
+2021-12-10,measured,measured,measured,regression on pit 50
+2021-12-11,measured,measured,measured,regression on pit 50
+2021-12-12,measured,measured,measured,regression on pit 50
+2021-12-13,measured,measured,measured,regression on pit 50
+2021-12-14,measured,measured,measured,regression on pit 50
+2021-12-15,measured,measured,measured,regression on pit 50
+2021-12-16,measured,measured,measured,regression on pit 50
+2021-12-17,measured,measured,measured,regression on pit 50
+2021-12-18,measured,measured,measured,regression on pit 50
+2021-12-19,measured,measured,measured,regression on pit 50
+2021-12-20,measured,measured,measured,regression on pit 50
+2021-12-21,measured,measured,measured,regression on pit 50
+2021-12-22,measured,measured,measured,regression on pit 50
+2021-12-23,measured,measured,measured,regression on pit 50
+2021-12-24,measured,measured,measured,regression on pit 50
+2021-12-25,measured,measured,measured,regression on pit 50
+2021-12-26,measured,measured,measured,regression on pit 50
+2021-12-27,measured,measured,measured,regression on pit 50
+2021-12-28,measured,measured,measured,regression on pit 50
+2021-12-29,measured,measured,measured,regression on pit 50
+2021-12-30,measured,measured,measured,regression on pit 50
+2021-12-31,measured,measured,measured,regression on pit 50
+2022-01-01,measured,measured,measured,regression on pit 50
+2022-01-02,measured,measured,measured,regression on pit 50
+2022-01-03,measured,measured,measured,regression on pit 50
+2022-01-04,measured,measured,measured,regression on pit 50
+2022-01-05,measured,measured,measured,regression on pit 50
+2022-01-06,measured,measured,measured,regression on pit 50
+2022-01-07,measured,measured,measured,regression on pit 50
+2022-01-08,measured,measured,measured,regression on pit 50
+2022-01-09,measured,measured,measured,regression on pit 50
+2022-01-10,measured,measured,measured,regression on pit 50
+2022-01-11,measured,measured,measured,regression on pit 50
+2022-01-12,measured,measured,measured,regression on pit 50
+2022-01-13,measured,measured,measured,regression on pit 50
+2022-01-14,measured,measured,measured,regression on pit 50
+2022-01-15,measured,measured,measured,regression on pit 50
+2022-01-16,measured,measured,measured,regression on pit 50
+2022-01-17,measured,measured,measured,regression on pit 50
+2022-01-18,measured,measured,measured,regression on pit 50
+2022-01-19,measured,measured,measured,regression on pit 50
+2022-01-20,measured,measured,measured,regression on pit 50
+2022-01-21,measured,measured,measured,regression on pit 50
+2022-01-22,measured,measured,measured,regression on pit 50
+2022-01-23,measured,measured,measured,regression on pit 50
+2022-01-24,measured,measured,measured,regression on pit 50
+2022-01-25,measured,measured,measured,regression on pit 50
+2022-01-26,measured,measured,measured,regression on pit 50
+2022-01-27,measured,measured,measured,regression on pit 50
+2022-01-28,measured,measured,measured,regression on pit 50
+2022-01-29,measured,measured,measured,regression on pit 50
+2022-01-30,measured,measured,measured,regression on pit 50
+2022-01-31,measured,measured,measured,regression on pit 50
+2022-02-01,measured,measured,measured,regression on pit 50
+2022-02-02,measured,measured,measured,regression on pit 50
+2022-02-03,measured,measured,measured,regression on pit 50
+2022-02-04,measured,measured,measured,regression on pit 50
+2022-02-05,measured,measured,measured,regression on pit 50
+2022-02-06,measured,measured,measured,regression on pit 50
+2022-02-07,measured,measured,measured,regression on pit 50
+2022-02-08,measured,measured,measured,regression on pit 50
+2022-02-09,measured,measured,measured,regression on pit 50
+2022-02-10,measured,measured,measured,regression on pit 50
+2022-02-11,measured,measured,measured,regression on pit 50
+2022-02-12,measured,measured,measured,regression on pit 50
+2022-02-13,measured,measured,measured,regression on pit 50
+2022-02-14,measured,measured,measured,regression on pit 50
+2022-02-15,measured,measured,measured,regression on pit 50
+2022-02-16,measured,measured,measured,regression on pit 50
+2022-02-17,measured,measured,measured,regression on pit 50
+2022-02-18,measured,measured,measured,regression on pit 50
+2022-02-19,measured,measured,measured,regression on pit 50
+2022-02-20,measured,measured,measured,regression on pit 50
+2022-02-21,measured,measured,measured,regression on pit 50
+2022-02-22,measured,measured,measured,regression on pit 50
+2022-02-23,measured,measured,measured,regression on pit 50
+2022-02-24,measured,measured,measured,regression on pit 50
+2022-02-25,measured,measured,measured,regression on pit 50
+2022-02-26,measured,measured,measured,regression on pit 50
+2022-02-27,measured,measured,measured,regression on pit 50
+2022-02-28,measured,measured,measured,regression on pit 50
+2022-03-01,measured,measured,measured,regression on pit 50
+2022-03-02,measured,measured,measured,regression on pit 50
+2022-03-03,measured,measured,measured,regression on pit 50
+2022-03-04,measured,measured,measured,regression on pit 50
+2022-03-05,measured,measured,measured,regression on pit 50
+2022-03-06,measured,measured,measured,regression on pit 50
+2022-03-07,measured,measured,measured,regression on pit 50
+2022-03-08,measured,measured,measured,regression on pit 50
+2022-03-09,measured,measured,measured,regression on pit 50
+2022-03-10,measured,measured,measured,regression on pit 50
+2022-03-11,measured,measured,measured,regression on pit 50
+2022-03-12,measured,measured,measured,regression on pit 50
+2022-03-13,measured,measured,measured,regression on pit 50
+2022-03-14,measured,measured,measured,regression on pit 50
+2022-03-15,measured,measured,measured,regression on pit 50
+2022-03-16,measured,measured,measured,regression on pit 50
+2022-03-17,measured,measured,measured,regression on pit 50
+2022-03-18,measured,measured,measured,regression on pit 50
+2022-03-19,measured,measured,measured,regression on pit 50
+2022-03-20,measured,measured,measured,regression on pit 50
+2022-03-21,measured,measured,measured,regression on pit 50
+2022-03-22,measured,measured,measured,regression on pit 50
+2022-03-23,measured,measured,measured,regression on pit 50
+2022-03-24,measured,measured,measured,regression on pit 50
+2022-03-25,measured,measured,measured,regression on pit 50
+2022-03-26,interpolated (linear),measured,measured,regression on pit 50
+2022-03-27,interpolated (linear),measured,measured,regression on pit 50
+2022-03-28,interpolated (linear),measured,measured,regression on pit 50
+2022-03-29,interpolated (linear),measured,measured,regression on pit 50
+2022-03-30,interpolated (linear),measured,measured,regression on pit 50
+2022-03-31,measured,measured,measured,regression on pit 50
+2022-04-01,measured,measured,measured,regression on pit 50
+2022-04-02,measured,measured,measured,regression on pit 50
+2022-04-03,measured,measured,measured,regression on pit 50
+2022-04-04,measured,measured,measured,regression on pit 50
+2022-04-05,measured,measured,measured,regression on pit 50
+2022-04-06,measured,measured,measured,regression on pit 50
+2022-04-07,measured,measured,measured,regression on pit 50
+2022-04-08,measured,measured,measured,regression on pit 50
+2022-04-09,measured,measured,measured,regression on pit 50
+2022-04-10,measured,measured,measured,regression on pit 50
+2022-04-11,measured,measured,measured,regression on pit 50
+2022-04-12,measured,measured,measured,regression on pit 50
+2022-04-13,measured,measured,measured,regression on pit 50
+2022-04-14,measured,measured,measured,regression on pit 50
+2022-04-15,measured,measured,measured,regression on pit 50
+2022-04-16,measured,measured,measured,regression on pit 50
+2022-04-17,measured,measured,measured,regression on pit 50
+2022-04-18,measured,measured,measured,regression on pit 50
+2022-04-19,measured,measured,measured,regression on pit 50
+2022-04-20,measured,measured,measured,regression on pit 50
+2022-04-21,measured,measured,measured,regression on pit 50
+2022-04-22,measured,measured,measured,regression on pit 50
+2022-04-23,measured,measured,measured,regression on pit 50
+2022-04-24,measured,measured,measured,regression on pit 50
+2022-04-25,measured,measured,measured,regression on pit 50
+2022-04-26,measured,measured,measured,regression on pit 50
+2022-04-27,measured,measured,measured,regression on pit 50
+2022-04-28,measured,measured,measured,regression on pit 50
+2022-04-29,measured,measured,measured,regression on pit 50
+2022-04-30,measured,measured,measured,regression on pit 50
+2022-05-01,measured,measured,measured,regression on pit 50
+2022-05-02,measured,measured,measured,regression on pit 50
+2022-05-03,measured,measured,measured,regression on pit 50
+2022-05-04,measured,measured,measured,regression on pit 50
+2022-05-05,measured,measured,measured,regression on pit 50
+2022-05-06,measured,measured,measured,regression on pit 50
+2022-05-07,measured,measured,measured,regression on pit 50
+2022-05-08,measured,measured,measured,regression on pit 50
+2022-05-09,measured,measured,measured,regression on pit 50
+2022-05-10,measured,measured,measured,regression on pit 50
+2022-05-11,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2022-05-12,measured,measured,measured,regression on pit 50
+2022-05-13,measured,measured,measured,regression on pit 50
+2022-05-14,measured,measured,measured,regression on pit 50
+2022-05-15,measured,measured,measured,regression on pit 50
+2022-05-16,measured,measured,measured,regression on pit 50
+2022-05-17,measured,measured,measured,regression on pit 50
+2022-05-18,measured,measured,measured,regression on pit 50
+2022-05-19,measured,measured,measured,regression on pit 50
+2022-05-20,measured,measured,measured,regression on pit 50
+2022-05-21,measured,measured,measured,regression on pit 50
+2022-05-22,measured,measured,measured,regression on pit 50
+2022-05-23,measured,measured,measured,regression on pit 50
+2022-05-24,measured,measured,measured,regression on pit 50
+2022-05-25,measured,measured,measured,regression on pit 50
+2022-05-26,measured,measured,measured,regression on pit 50
+2022-05-27,measured,measured,measured,regression on pit 50
+2022-05-28,measured,measured,measured,regression on pit 50
+2022-05-29,measured,measured,measured,regression on pit 50
+2022-05-30,measured,measured,measured,regression on pit 50
+2022-05-31,measured,regression from HYY_SOIL.tsoil_A,measured,regression on pit 50
+2022-06-01,measured,measured,measured,regression on pit 50
+2022-06-02,measured,measured,measured,regression on pit 50
+2022-06-03,measured,measured,measured,regression on pit 50
+2022-06-04,measured,measured,measured,regression on pit 50
+2022-06-05,measured,measured,measured,regression on pit 50
+2022-06-06,measured,measured,measured,regression on pit 50
+2022-06-07,measured,measured,measured,regression on pit 50
+2022-06-08,measured,measured,measured,regression on pit 50
+2022-06-09,measured,measured,measured,regression on pit 50
+2022-06-10,measured,measured,measured,regression on pit 50
+2022-06-11,measured,measured,measured,regression on pit 50
+2022-06-12,measured,measured,measured,regression on pit 50
+2022-06-13,measured,measured,measured,regression on pit 50
+2022-06-14,measured,measured,measured,regression on pit 50
+2022-06-15,measured,measured,measured,regression on pit 50
+2022-06-16,measured,measured,measured,regression on pit 50
+2022-06-17,measured,measured,measured,regression on pit 50
+2022-06-18,measured,measured,measured,regression on pit 50
+2022-06-19,measured,measured,measured,regression on pit 50
+2022-06-20,measured,measured,measured,regression on pit 50
+2022-06-21,measured,measured,measured,regression on pit 50
+2022-06-22,measured,measured,measured,regression on pit 50
+2022-06-23,measured,measured,measured,regression on pit 50
+2022-06-24,measured,measured,measured,regression on pit 50
+2022-06-25,measured,measured,measured,regression on pit 50
+2022-06-26,measured,measured,measured,regression on pit 50
+2022-06-27,measured,measured,measured,regression on pit 50
+2022-06-28,measured,measured,measured,regression on pit 50
+2022-06-29,measured,measured,measured,regression on pit 50
+2022-06-30,measured,measured,measured,regression on pit 50
+2022-07-01,measured,measured,measured,regression on pit 50
+2022-07-02,measured,measured,measured,regression on pit 50
+2022-07-03,measured,measured,measured,regression on pit 50
+2022-07-04,measured,measured,measured,regression on pit 50
+2022-07-05,measured,measured,measured,regression on pit 50
+2022-07-06,measured,measured,measured,regression on pit 50
+2022-07-07,measured,measured,measured,regression on pit 50
+2022-07-08,measured,measured,measured,regression on pit 50
+2022-07-09,measured,measured,measured,regression on pit 50
+2022-07-10,measured,measured,measured,regression on pit 50
+2022-07-11,measured,measured,measured,regression on pit 50
+2022-07-12,measured,measured,measured,regression on pit 50
+2022-07-13,measured,measured,measured,regression on pit 50
+2022-07-14,measured,measured,measured,regression on pit 50
+2022-07-15,measured,measured,measured,regression on pit 50
+2022-07-16,measured,measured,measured,regression on pit 50
+2022-07-17,measured,measured,measured,regression on pit 50
+2022-07-18,measured,measured,measured,regression on pit 50
+2022-07-19,measured,measured,measured,regression on pit 50
+2022-07-20,measured,measured,measured,regression on pit 50
+2022-07-21,measured,measured,measured,regression on pit 50
+2022-07-22,measured,measured,measured,regression on pit 50
+2022-07-23,measured,measured,measured,regression on pit 50
+2022-07-24,measured,measured,measured,regression on pit 50
+2022-07-25,measured,measured,measured,regression on pit 50
+2022-07-26,measured,measured,measured,regression on pit 50
+2022-07-27,measured,measured,measured,regression on pit 50
+2022-07-28,measured,measured,measured,regression on pit 50
+2022-07-29,measured,measured,measured,regression on pit 50
+2022-07-30,measured,measured,measured,regression on pit 50
+2022-07-31,measured,measured,measured,regression on pit 50
+2022-08-01,measured,measured,measured,regression on pit 50
+2022-08-02,measured,measured,measured,regression on pit 50
+2022-08-03,measured,measured,measured,regression on pit 50
+2022-08-04,measured,measured,measured,regression on pit 50
+2022-08-05,measured,measured,measured,regression on pit 50
+2022-08-06,measured,measured,measured,regression on pit 50
+2022-08-07,measured,measured,measured,regression on pit 50
+2022-08-08,measured,measured,measured,regression on pit 50
+2022-08-09,measured,measured,measured,regression on pit 50
+2022-08-10,measured,measured,measured,regression on pit 50
+2022-08-11,measured,measured,measured,regression on pit 50
+2022-08-12,measured,measured,measured,regression on pit 50
+2022-08-13,measured,measured,measured,regression on pit 50
+2022-08-14,measured,measured,measured,regression on pit 50
+2022-08-15,measured,measured,measured,regression on pit 50
+2022-08-16,measured,measured,measured,regression on pit 50
+2022-08-17,measured,measured,measured,regression on pit 50
+2022-08-18,measured,measured,measured,regression on pit 50
+2022-08-19,measured,measured,measured,regression on pit 50
+2022-08-20,measured,measured,measured,regression on pit 50
+2022-08-21,measured,measured,measured,regression on pit 50
+2022-08-22,measured,measured,measured,regression on pit 50
+2022-08-23,measured,measured,measured,regression on pit 50
+2022-08-24,measured,measured,measured,regression on pit 50
+2022-08-25,measured,measured,measured,regression on pit 50
+2022-08-26,measured,measured,measured,regression on pit 50
+2022-08-27,measured,measured,measured,regression on pit 50
+2022-08-28,measured,measured,measured,regression on pit 50
+2022-08-29,measured,measured,measured,regression on pit 50
+2022-08-30,measured,measured,measured,regression on pit 50
+2022-08-31,measured,measured,measured,regression on pit 50
+2022-09-01,measured,measured,measured,regression on pit 50
+2022-09-02,measured,measured,measured,regression on pit 50
+2022-09-03,measured,measured,measured,regression on pit 50
+2022-09-04,measured,measured,measured,regression on pit 50
+2022-09-05,measured,measured,measured,regression on pit 50
+2022-09-06,measured,measured,measured,regression on pit 50
+2022-09-07,measured,measured,measured,regression on pit 50
+2022-09-08,measured,measured,measured,regression on pit 50
+2022-09-09,measured,measured,measured,regression on pit 50
+2022-09-10,measured,measured,measured,regression on pit 50
+2022-09-11,measured,measured,measured,regression on pit 50
+2022-09-12,measured,measured,measured,regression on pit 50
+2022-09-13,measured,measured,measured,regression on pit 50
+2022-09-14,measured,measured,measured,regression on pit 50
+2022-09-15,measured,measured,measured,regression on pit 50
+2022-09-16,measured,measured,measured,regression on pit 50
+2022-09-17,measured,measured,measured,regression on pit 50
+2022-09-18,measured,measured,measured,regression on pit 50
+2022-09-19,measured,measured,measured,regression on pit 50
+2022-09-20,measured,measured,measured,regression on pit 50
+2022-09-21,measured,measured,measured,regression on pit 50
+2022-09-22,measured,measured,measured,regression on pit 50
+2022-09-23,measured,measured,measured,regression on pit 50
+2022-09-24,measured,measured,measured,regression on pit 50
+2022-09-25,measured,measured,measured,regression on pit 50
+2022-09-26,measured,measured,measured,regression on pit 50
+2022-09-27,measured,measured,measured,regression on pit 50
+2022-09-28,measured,measured,measured,regression on pit 50
+2022-09-29,measured,measured,measured,regression on pit 50
+2022-09-30,measured,measured,measured,regression on pit 50
+2022-10-01,measured,measured,measured,regression on pit 50
+2022-10-02,measured,measured,measured,regression on pit 50
+2022-10-03,measured,measured,measured,regression on pit 50
+2022-10-04,measured,measured,measured,regression on pit 50
+2022-10-05,measured,measured,measured,regression on pit 50
+2022-10-06,measured,measured,measured,regression on pit 50
+2022-10-07,measured,measured,measured,regression on pit 50
+2022-10-08,measured,measured,measured,regression on pit 50
+2022-10-09,measured,measured,measured,regression on pit 50
+2022-10-10,measured,measured,measured,regression on pit 50
+2022-10-11,measured,measured,measured,"new probes, scaled"
+2022-10-12,measured,measured,measured,"new probes, scaled"
+2022-10-13,measured,measured,measured,"new probes, scaled"
+2022-10-14,measured,measured,measured,"new probes, scaled"
+2022-10-15,measured,measured,measured,"new probes, scaled"
+2022-10-16,measured,measured,measured,"new probes, scaled"
+2022-10-17,measured,measured,measured,"new probes, scaled"
+2022-10-18,measured,measured,measured,"new probes, scaled"
+2022-10-19,measured,measured,measured,"new probes, scaled"
+2022-10-20,measured,measured,measured,"new probes, scaled"
+2022-10-21,measured,measured,measured,"new probes, scaled"
+2022-10-22,measured,measured,measured,"new probes, scaled"
+2022-10-23,measured,measured,measured,"new probes, scaled"
+2022-10-24,measured,measured,measured,"new probes, scaled"
+2022-10-25,measured,measured,measured,"new probes, scaled"
+2022-10-26,measured,measured,measured,"new probes, scaled"
+2022-10-27,measured,measured,measured,"new probes, scaled"
+2022-10-28,measured,measured,measured,"new probes, scaled"
+2022-10-29,measured,measured,measured,"new probes, scaled"
+2022-10-30,measured,measured,measured,"new probes, scaled"
+2022-10-31,measured,measured,measured,"new probes, scaled"
+2022-11-01,measured,measured,measured,"new probes, scaled"
+2022-11-02,measured,measured,measured,"new probes, scaled"
+2022-11-03,measured,measured,measured,"new probes, scaled"
+2022-11-04,measured,measured,measured,"new probes, scaled"
+2022-11-05,measured,measured,measured,"new probes, scaled"
+2022-11-06,measured,measured,measured,"new probes, scaled"
+2022-11-07,measured,measured,measured,"new probes, scaled"
+2022-11-08,measured,measured,measured,"new probes, scaled"
+2022-11-09,measured,measured,measured,"new probes, scaled"
+2022-11-10,measured,measured,measured,"new probes, scaled"
+2022-11-11,measured,measured,measured,"new probes, scaled"
+2022-11-12,measured,measured,measured,"new probes, scaled"
+2022-11-13,measured,measured,measured,"new probes, scaled"
+2022-11-14,measured,measured,measured,"new probes, scaled"
+2022-11-15,measured,measured,measured,"new probes, scaled"
+2022-11-16,measured,measured,measured,"new probes, scaled"
+2022-11-17,measured,measured,measured,"new probes, scaled"
+2022-11-18,measured,measured,measured,"new probes, scaled"
+2022-11-19,measured,measured,measured,"new probes, scaled"
+2022-11-20,measured,measured,measured,"new probes, scaled"
+2022-11-21,measured,measured,measured,"new probes, scaled"
+2022-11-22,measured,measured,measured,"new probes, scaled"
+2022-11-23,measured,measured,measured,"new probes, scaled"
+2022-11-24,measured,measured,measured,"new probes, scaled"
+2022-11-25,measured,measured,measured,"new probes, scaled"
+2022-11-26,measured,measured,measured,"new probes, scaled"
+2022-11-27,measured,measured,measured,"new probes, scaled"
+2022-11-28,measured,measured,measured,"new probes, scaled"
+2022-11-29,measured,measured,measured,"new probes, scaled"
+2022-11-30,measured,measured,measured,"new probes, scaled"
+2022-12-01,measured,measured,measured,"new probes, scaled"
+2022-12-02,measured,measured,measured,"new probes, scaled"
+2022-12-03,measured,measured,measured,"new probes, scaled"
+2022-12-04,measured,measured,measured,"new probes, scaled"
+2022-12-05,measured,measured,measured,"new probes, scaled"
+2022-12-06,measured,measured,measured,"new probes, scaled"
+2022-12-07,measured,measured,measured,"new probes, scaled"
+2022-12-08,measured,measured,measured,"new probes, scaled"
+2022-12-09,measured,measured,measured,"new probes, scaled"
+2022-12-10,measured,measured,measured,"new probes, scaled"
+2022-12-11,measured,measured,measured,"new probes, scaled"
+2022-12-12,measured,measured,measured,"new probes, scaled"
+2022-12-13,measured,measured,measured,"new probes, scaled"
+2022-12-14,measured,measured,measured,"new probes, scaled"
+2022-12-15,measured,measured,measured,"new probes, scaled"
+2022-12-16,measured,measured,measured,"new probes, scaled"
+2022-12-17,measured,measured,measured,"new probes, scaled"
+2022-12-18,measured,measured,measured,"new probes, scaled"
+2022-12-19,measured,measured,measured,"new probes, scaled"
+2022-12-20,measured,measured,measured,"new probes, scaled"
+2022-12-21,measured,measured,measured,"new probes, scaled"
+2022-12-22,measured,measured,measured,"new probes, scaled"
+2022-12-23,measured,measured,measured,"new probes, scaled"
+2022-12-24,measured,measured,measured,"new probes, scaled"
+2022-12-25,measured,measured,measured,"new probes, scaled"
+2022-12-26,measured,measured,measured,"new probes, scaled"
+2022-12-27,measured,measured,measured,"new probes, scaled"
+2022-12-28,measured,measured,measured,"new probes, scaled"
+2022-12-29,measured,measured,measured,"new probes, scaled"
+2022-12-30,measured,measured,measured,"new probes, scaled"
+2022-12-31,measured,measured,measured,"new probes, scaled"
+2023-01-01,measured,measured,measured,"new probes, scaled"
+2023-01-02,measured,measured,measured,"new probes, scaled"
+2023-01-03,measured,measured,measured,"new probes, scaled"
+2023-01-04,measured,measured,measured,"new probes, scaled"
+2023-01-05,measured,measured,measured,"new probes, scaled"
+2023-01-06,measured,measured,measured,"new probes, scaled"
+2023-01-07,measured,measured,measured,"new probes, scaled"
+2023-01-08,measured,measured,measured,"new probes, scaled"
+2023-01-09,measured,measured,measured,"new probes, scaled"
+2023-01-10,measured,measured,measured,"new probes, scaled"
+2023-01-11,measured,measured,measured,"new probes, scaled"
+2023-01-12,measured,measured,measured,"new probes, scaled"
+2023-01-13,measured,measured,measured,"new probes, scaled"
+2023-01-14,measured,measured,measured,"new probes, scaled"
+2023-01-15,measured,measured,measured,"new probes, scaled"
+2023-01-16,measured,measured,measured,"new probes, scaled"
+2023-01-17,measured,measured,measured,"new probes, scaled"
+2023-01-18,measured,measured,measured,"new probes, scaled"
+2023-01-19,measured,measured,measured,"new probes, scaled"
+2023-01-20,measured,measured,measured,"new probes, scaled"
+2023-01-21,measured,measured,measured,"new probes, scaled"
+2023-01-22,measured,measured,measured,"new probes, scaled"
+2023-01-23,measured,measured,measured,"new probes, scaled"
+2023-01-24,measured,measured,measured,"new probes, scaled"
+2023-01-25,measured,measured,measured,"new probes, scaled"
+2023-01-26,measured,measured,measured,"new probes, scaled"
+2023-01-27,measured,measured,measured,"new probes, scaled"
+2023-01-28,measured,measured,measured,"new probes, scaled"
+2023-01-29,measured,measured,measured,"new probes, scaled"
+2023-01-30,measured,measured,measured,"new probes, scaled"
+2023-01-31,measured,measured,measured,"new probes, scaled"
+2023-02-01,measured,measured,measured,"new probes, scaled"
+2023-02-02,measured,measured,measured,"new probes, scaled"
+2023-02-03,measured,measured,measured,"new probes, scaled"
+2023-02-04,measured,measured,measured,"new probes, scaled"
+2023-02-05,measured,measured,measured,"new probes, scaled"
+2023-02-06,measured,measured,measured,"new probes, scaled"
+2023-02-07,measured,measured,measured,"new probes, scaled"
+2023-02-08,measured,measured,measured,"new probes, scaled"
+2023-02-09,measured,measured,measured,"new probes, scaled"
+2023-02-10,measured,measured,measured,"new probes, scaled"
+2023-02-11,measured,measured,measured,"new probes, scaled"
+2023-02-12,measured,measured,measured,"new probes, scaled"
+2023-02-13,measured,measured,measured,"new probes, scaled"
+2023-02-14,measured,measured,measured,"new probes, scaled"
+2023-02-15,measured,measured,measured,"new probes, scaled"
+2023-02-16,measured,measured,measured,"new probes, scaled"
+2023-02-17,measured,measured,measured,"new probes, scaled"
+2023-02-18,measured,measured,measured,"new probes, scaled"
+2023-02-19,measured,measured,measured,"new probes, scaled"
+2023-02-20,measured,measured,measured,"new probes, scaled"
+2023-02-21,measured,measured,measured,"new probes, scaled"
+2023-02-22,measured,measured,measured,"new probes, scaled"
+2023-02-23,measured,measured,measured,"new probes, scaled"
+2023-02-24,measured,measured,measured,"new probes, scaled"
+2023-02-25,measured,measured,measured,"new probes, scaled"
+2023-02-26,measured,measured,measured,"new probes, scaled"
+2023-02-27,measured,measured,measured,"new probes, scaled"
+2023-02-28,measured,measured,measured,"new probes, scaled"
+2023-03-01,measured,measured,measured,"new probes, scaled"
+2023-03-02,measured,measured,measured,"new probes, scaled"
+2023-03-03,measured,measured,measured,"new probes, scaled"
+2023-03-04,measured,measured,measured,"new probes, scaled"
+2023-03-05,measured,measured,measured,"new probes, scaled"
+2023-03-06,measured,measured,measured,"new probes, scaled"
+2023-03-07,measured,measured,measured,"new probes, scaled"
+2023-03-08,measured,measured,measured,"new probes, scaled"
+2023-03-09,measured,measured,measured,"new probes, scaled"
+2023-03-10,measured,measured,measured,"new probes, scaled"
+2023-03-11,measured,measured,measured,"new probes, scaled"
+2023-03-12,measured,measured,measured,"new probes, scaled"
+2023-03-13,measured,measured,measured,"new probes, scaled"
+2023-03-14,measured,measured,measured,"new probes, scaled"
+2023-03-15,measured,measured,measured,"new probes, scaled"
+2023-03-16,measured,measured,measured,"new probes, scaled"
+2023-03-17,measured,measured,measured,"new probes, scaled"
+2023-03-18,measured,measured,measured,"new probes, scaled"
+2023-03-19,measured,measured,measured,"new probes, scaled"
+2023-03-20,measured,measured,measured,"new probes, scaled"
+2023-03-21,measured,measured,measured,"new probes, scaled"
+2023-03-22,measured,measured,measured,"new probes, scaled"
+2023-03-23,measured,measured,measured,"new probes, scaled"
+2023-03-24,measured,measured,measured,"new probes, scaled"
+2023-03-25,measured,measured,measured,"new probes, scaled"
+2023-03-26,measured,measured,measured,"new probes, scaled"
+2023-03-27,measured,measured,measured,"new probes, scaled"
+2023-03-28,measured,measured,measured,"new probes, scaled"
+2023-03-29,measured,measured,measured,"new probes, scaled"
+2023-03-30,measured,measured,measured,"new probes, scaled"
+2023-03-31,measured,measured,measured,"new probes, scaled"
+2023-04-01,measured,measured,measured,"new probes, scaled"
+2023-04-02,measured,measured,measured,"new probes, scaled"
+2023-04-03,measured,measured,measured,interpolated (gap <= 14 d)
+2023-04-04,measured,measured,measured,interpolated (gap <= 14 d)
+2023-04-05,measured,measured,measured,"new probes, scaled"
+2023-04-06,measured,measured,measured,"new probes, scaled"
+2023-04-07,measured,measured,measured,"new probes, scaled"
+2023-04-08,measured,measured,measured,"new probes, scaled"
+2023-04-09,measured,measured,measured,"new probes, scaled"
+2023-04-10,measured,measured,measured,"new probes, scaled"
+2023-04-11,measured,measured,measured,"new probes, scaled"
+2023-04-12,measured,measured,measured,interpolated (gap <= 14 d)
+2023-04-13,measured,measured,measured,"new probes, scaled"
+2023-04-14,measured,measured,measured,"new probes, scaled"
+2023-04-15,measured,measured,measured,"new probes, scaled"
+2023-04-16,measured,measured,measured,"new probes, scaled"
+2023-04-17,measured,measured,measured,"new probes, scaled"
+2023-04-18,measured,measured,measured,"new probes, scaled"
+2023-04-19,measured,measured,measured,"new probes, scaled"
+2023-04-20,measured,measured,measured,"new probes, scaled"
+2023-04-21,measured,measured,measured,"new probes, scaled"
+2023-04-22,measured,measured,measured,"new probes, scaled"
+2023-04-23,measured,measured,measured,"new probes, scaled"
+2023-04-24,measured,measured,measured,"new probes, scaled"
+2023-04-25,measured,measured,measured,"new probes, scaled"
+2023-04-26,measured,measured,measured,"new probes, scaled"
+2023-04-27,measured,measured,measured,"new probes, scaled"
+2023-04-28,measured,measured,measured,"new probes, scaled"
+2023-04-29,measured,measured,measured,"new probes, scaled"
+2023-04-30,measured,measured,measured,"new probes, scaled"
+2023-05-01,measured,measured,measured,"new probes, scaled"
+2023-05-02,measured,measured,measured,"new probes, scaled"
+2023-05-03,measured,measured,measured,"new probes, scaled"
+2023-05-04,measured,measured,measured,"new probes, scaled"
+2023-05-05,measured,measured,measured,"new probes, scaled"
+2023-05-06,measured,measured,measured,"new probes, scaled"
+2023-05-07,measured,measured,measured,"new probes, scaled"
+2023-05-08,measured,measured,measured,"new probes, scaled"
+2023-05-09,measured,measured,measured,"new probes, scaled"
+2023-05-10,measured,measured,measured,"new probes, scaled"
+2023-05-11,measured,measured,measured,"new probes, scaled"
+2023-05-12,measured,measured,measured,"new probes, scaled"
+2023-05-13,measured,measured,measured,"new probes, scaled"
+2023-05-14,measured,measured,measured,"new probes, scaled"
+2023-05-15,measured,measured,measured,"new probes, scaled"
+2023-05-16,measured,measured,measured,"new probes, scaled"
+2023-05-17,measured,measured,measured,"new probes, scaled"
+2023-05-18,measured,measured,measured,"new probes, scaled"
+2023-05-19,measured,measured,measured,"new probes, scaled"
+2023-05-20,measured,measured,measured,"new probes, scaled"
+2023-05-21,measured,measured,measured,"new probes, scaled"
+2023-05-22,measured,measured,measured,"new probes, scaled"
+2023-05-23,measured,measured,measured,"new probes, scaled"
+2023-05-24,measured,measured,measured,"new probes, scaled"
+2023-05-25,measured,measured,measured,"new probes, scaled"
+2023-05-26,measured,measured,measured,"new probes, scaled"
+2023-05-27,measured,measured,measured,"new probes, scaled"
+2023-05-28,measured,measured,measured,"new probes, scaled"
+2023-05-29,measured,measured,measured,"new probes, scaled"
+2023-05-30,measured,measured,measured,"new probes, scaled"
+2023-05-31,measured,measured,measured,"new probes, scaled"
+2023-06-01,measured,measured,measured,"new probes, scaled"
+2023-06-02,measured,measured,measured,"new probes, scaled"
+2023-06-03,measured,measured,measured,"new probes, scaled"
+2023-06-04,measured,measured,measured,"new probes, scaled"
+2023-06-05,measured,measured,measured,"new probes, scaled"
+2023-06-06,measured,measured,measured,"new probes, scaled"
+2023-06-07,measured,measured,measured,"new probes, scaled"
+2023-06-08,measured,measured,measured,interpolated (gap <= 14 d)
+2023-06-09,measured,measured,measured,interpolated (gap <= 14 d)
+2023-06-10,measured,measured,measured,interpolated (gap <= 14 d)
+2023-06-11,measured,measured,measured,interpolated (gap <= 14 d)
+2023-06-12,measured,measured,measured,"new probes, scaled"
+2023-06-13,measured,measured,measured,"new probes, scaled"
+2023-06-14,measured,measured,measured,"new probes, scaled"
+2023-06-15,measured,measured,measured,"new probes, scaled"
+2023-06-16,measured,measured,measured,"new probes, scaled"
+2023-06-17,measured,measured,measured,"new probes, scaled"
+2023-06-18,measured,measured,measured,"new probes, scaled"
+2023-06-19,measured,measured,measured,"new probes, scaled"
+2023-06-20,measured,measured,measured,"new probes, scaled"
+2023-06-21,measured,measured,measured,"new probes, scaled"
+2023-06-22,measured,measured,measured,"new probes, scaled"
+2023-06-23,measured,measured,measured,"new probes, scaled"
+2023-06-24,measured,measured,measured,"new probes, scaled"
+2023-06-25,measured,measured,measured,"new probes, scaled"
+2023-06-26,measured,measured,measured,"new probes, scaled"
+2023-06-27,measured,measured,measured,"new probes, scaled"
+2023-06-28,measured,measured,measured,"new probes, scaled"
+2023-06-29,measured,measured,measured,"new probes, scaled"
+2023-06-30,measured,measured,measured,"new probes, scaled"
+2023-07-01,measured,measured,measured,"new probes, scaled"
+2023-07-02,measured,measured,measured,"new probes, scaled"
+2023-07-03,measured,measured,measured,"new probes, scaled"
+2023-07-04,measured,measured,measured,"new probes, scaled"
+2023-07-05,measured,measured,measured,"new probes, scaled"
+2023-07-06,measured,measured,measured,"new probes, scaled"
+2023-07-07,measured,measured,measured,"new probes, scaled"
+2023-07-08,measured,measured,measured,"new probes, scaled"
+2023-07-09,measured,measured,measured,"new probes, scaled"
+2023-07-10,measured,measured,measured,"new probes, scaled"
+2023-07-11,measured,measured,measured,"new probes, scaled"
+2023-07-12,measured,measured,measured,"new probes, scaled"
+2023-07-13,measured,measured,measured,"new probes, scaled"
+2023-07-14,measured,measured,measured,"new probes, scaled"
+2023-07-15,measured,measured,measured,"new probes, scaled"
+2023-07-16,measured,measured,measured,"new probes, scaled"
+2023-07-17,measured,measured,measured,"new probes, scaled"
+2023-07-18,measured,measured,measured,"new probes, scaled"
+2023-07-19,measured,measured,measured,"new probes, scaled"
+2023-07-20,measured,measured,measured,"new probes, scaled"
+2023-07-21,measured,measured,measured,"new probes, scaled"
+2023-07-22,measured,measured,measured,"new probes, scaled"
+2023-07-23,measured,measured,measured,"new probes, scaled"
+2023-07-24,measured,measured,measured,"new probes, scaled"
+2023-07-25,measured,measured,measured,"new probes, scaled"
+2023-07-26,measured,measured,measured,"new probes, scaled"
+2023-07-27,measured,measured,measured,"new probes, scaled"
+2023-07-28,measured,measured,measured,"new probes, scaled"
+2023-07-29,measured,measured,measured,"new probes, scaled"
+2023-07-30,measured,measured,measured,"new probes, scaled"
+2023-07-31,measured,measured,measured,"new probes, scaled"
+2023-08-01,measured,measured,measured,"new probes, scaled"
+2023-08-02,measured,measured,measured,"new probes, scaled"
+2023-08-03,measured,measured,measured,"new probes, scaled"
+2023-08-04,measured,measured,measured,"new probes, scaled"
+2023-08-05,measured,measured,measured,"new probes, scaled"
+2023-08-06,measured,measured,measured,"new probes, scaled"
+2023-08-07,measured,measured,measured,"new probes, scaled"
+2023-08-08,measured,measured,measured,"new probes, scaled"
+2023-08-09,measured,measured,measured,"new probes, scaled"
+2023-08-10,measured,measured,measured,"new probes, scaled"
+2023-08-11,measured,measured,measured,"new probes, scaled"
+2023-08-12,measured,measured,measured,"new probes, scaled"
+2023-08-13,measured,measured,measured,"new probes, scaled"
+2023-08-14,measured,measured,measured,"new probes, scaled"
+2023-08-15,measured,measured,measured,"new probes, scaled"
+2023-08-16,measured,measured,measured,"new probes, scaled"
+2023-08-17,measured,measured,measured,"new probes, scaled"
+2023-08-18,measured,measured,measured,"new probes, scaled"
+2023-08-19,measured,measured,measured,"new probes, scaled"
+2023-08-20,measured,measured,measured,"new probes, scaled"
+2023-08-21,measured,measured,measured,"new probes, scaled"
+2023-08-22,measured,measured,measured,"new probes, scaled"
+2023-08-23,measured,measured,measured,"new probes, scaled"
+2023-08-24,measured,measured,measured,"new probes, scaled"
+2023-08-25,measured,measured,measured,"new probes, scaled"
+2023-08-26,measured,measured,measured,"new probes, scaled"
+2023-08-27,measured,measured,measured,"new probes, scaled"
+2023-08-28,measured,measured,measured,"new probes, scaled"
+2023-08-29,measured,measured,measured,"new probes, scaled"
+2023-08-30,measured,measured,measured,"new probes, scaled"
+2023-08-31,measured,measured,measured,"new probes, scaled"
+2023-09-01,measured,measured,measured,"new probes, scaled"
+2023-09-02,measured,measured,measured,"new probes, scaled"
+2023-09-03,measured,measured,measured,"new probes, scaled"
+2023-09-04,measured,measured,measured,"new probes, scaled"
+2023-09-05,measured,measured,measured,"new probes, scaled"
+2023-09-06,measured,measured,measured,"new probes, scaled"
+2023-09-07,measured,measured,measured,"new probes, scaled"
+2023-09-08,measured,measured,measured,"new probes, scaled"
+2023-09-09,measured,measured,measured,"new probes, scaled"
+2023-09-10,measured,measured,measured,"new probes, scaled"
+2023-09-11,measured,measured,measured,"new probes, scaled"
+2023-09-12,measured,measured,measured,"new probes, scaled"
+2023-09-13,measured,measured,measured,"new probes, scaled"
+2023-09-14,measured,measured,measured,"new probes, scaled"
+2023-09-15,measured,measured,measured,"new probes, scaled"
+2023-09-16,measured,measured,measured,"new probes, scaled"
+2023-09-17,measured,measured,measured,"new probes, scaled"
+2023-09-18,measured,measured,measured,"new probes, scaled"
+2023-09-19,measured,measured,measured,"new probes, scaled"
+2023-09-20,measured,measured,measured,"new probes, scaled"
+2023-09-21,measured,measured,measured,"new probes, scaled"
+2023-09-22,measured,measured,measured,"new probes, scaled"
+2023-09-23,measured,measured,measured,"new probes, scaled"
+2023-09-24,measured,measured,measured,"new probes, scaled"
+2023-09-25,measured,measured,measured,"new probes, scaled"
+2023-09-26,measured,measured,measured,"new probes, scaled"
+2023-09-27,measured,measured,measured,"new probes, scaled"
+2023-09-28,measured,measured,measured,"new probes, scaled"
+2023-09-29,measured,measured,measured,"new probes, scaled"
+2023-09-30,measured,measured,measured,"new probes, scaled"
+2023-10-01,measured,measured,measured,"new probes, scaled"
+2023-10-02,measured,measured,measured,"new probes, scaled"
+2023-10-03,measured,measured,measured,"new probes, scaled"
+2023-10-04,measured,measured,measured,"new probes, scaled"
+2023-10-05,measured,measured,measured,"new probes, scaled"
+2023-10-06,measured,measured,measured,"new probes, scaled"
+2023-10-07,measured,measured,measured,"new probes, scaled"
+2023-10-08,measured,measured,measured,"new probes, scaled"
+2023-10-09,measured,measured,measured,"new probes, scaled"
+2023-10-10,measured,measured,measured,"new probes, scaled"
+2023-10-11,measured,measured,measured,"new probes, scaled"
+2023-10-12,measured,measured,measured,"new probes, scaled"
+2023-10-13,measured,measured,measured,"new probes, scaled"
+2023-10-14,measured,measured,measured,"new probes, scaled"
+2023-10-15,measured,measured,measured,"new probes, scaled"
+2023-10-16,measured,measured,measured,"new probes, scaled"
+2023-10-17,measured,measured,measured,"new probes, scaled"
+2023-10-18,measured,measured,measured,"new probes, scaled"
+2023-10-19,measured,measured,measured,"new probes, scaled"
+2023-10-20,measured,measured,measured,"new probes, scaled"
+2023-10-21,measured,measured,measured,"new probes, scaled"
+2023-10-22,measured,measured,measured,"new probes, scaled"
+2023-10-23,measured,measured,measured,"new probes, scaled"
+2023-10-24,measured,measured,measured,"new probes, scaled"
+2023-10-25,measured,measured,measured,"new probes, scaled"
+2023-10-26,measured,measured,measured,"new probes, scaled"
+2023-10-27,measured,measured,measured,"new probes, scaled"
+2023-10-28,measured,measured,measured,"new probes, scaled"
+2023-10-29,measured,measured,measured,"new probes, scaled"
+2023-10-30,measured,measured,measured,"new probes, scaled"
+2023-10-31,measured,measured,measured,"new probes, scaled"
+2023-11-01,measured,measured,measured,"new probes, scaled"
+2023-11-02,measured,measured,measured,"new probes, scaled"
+2023-11-03,measured,measured,measured,"new probes, scaled"
+2023-11-04,measured,measured,measured,"new probes, scaled"
+2023-11-05,measured,measured,measured,"new probes, scaled"
+2023-11-06,measured,measured,measured,"new probes, scaled"
+2023-11-07,measured,measured,measured,"new probes, scaled"
+2023-11-08,measured,measured,measured,"new probes, scaled"
+2023-11-09,measured,measured,measured,"new probes, scaled"
+2023-11-10,measured,measured,measured,"new probes, scaled"
+2023-11-11,measured,measured,measured,"new probes, scaled"
+2023-11-12,measured,measured,measured,"new probes, scaled"
+2023-11-13,measured,measured,measured,"new probes, scaled"
+2023-11-14,measured,measured,measured,"new probes, scaled"
+2023-11-15,measured,measured,measured,"new probes, scaled"
+2023-11-16,measured,measured,measured,"new probes, scaled"
+2023-11-17,measured,measured,measured,"new probes, scaled"
+2023-11-18,measured,measured,measured,"new probes, scaled"
+2023-11-19,measured,measured,measured,"new probes, scaled"
+2023-11-20,measured,measured,measured,"new probes, scaled"
+2023-11-21,measured,measured,measured,"new probes, scaled"
+2023-11-22,interpolated (linear),measured,measured,"new probes, scaled"
+2023-11-23,measured,measured,measured,"new probes, scaled"
+2023-11-24,measured,measured,measured,"new probes, scaled"
+2023-11-25,measured,measured,measured,"new probes, scaled"
+2023-11-26,measured,measured,measured,"new probes, scaled"
+2023-11-27,measured,measured,measured,"new probes, scaled"
+2023-11-28,measured,measured,measured,"new probes, scaled"
+2023-11-29,measured,measured,measured,"new probes, scaled"
+2023-11-30,measured,measured,measured,"new probes, scaled"
+2023-12-01,measured,measured,measured,"new probes, scaled"
+2023-12-02,measured,measured,measured,"new probes, scaled"
+2023-12-03,measured,measured,measured,"new probes, scaled"
+2023-12-04,measured,measured,measured,"new probes, scaled"
+2023-12-05,measured,measured,measured,"new probes, scaled"
+2023-12-06,measured,measured,measured,"new probes, scaled"
+2023-12-07,measured,measured,measured,"new probes, scaled"
+2023-12-08,measured,measured,measured,"new probes, scaled"
+2023-12-09,measured,measured,measured,"new probes, scaled"
+2023-12-10,measured,measured,measured,"new probes, scaled"
+2023-12-11,measured,measured,measured,"new probes, scaled"
+2023-12-12,measured,measured,measured,"new probes, scaled"
+2023-12-13,measured,measured,measured,"new probes, scaled"
+2023-12-14,measured,measured,measured,"new probes, scaled"
+2023-12-15,measured,measured,measured,"new probes, scaled"
+2023-12-16,measured,measured,measured,"new probes, scaled"
+2023-12-17,measured,measured,measured,"new probes, scaled"
+2023-12-18,measured,measured,measured,"new probes, scaled"
+2023-12-19,measured,measured,measured,"new probes, scaled"
+2023-12-20,measured,measured,measured,"new probes, scaled"
+2023-12-21,measured,measured,measured,"new probes, scaled"
+2023-12-22,measured,measured,measured,"new probes, scaled"
+2023-12-23,measured,measured,measured,"new probes, scaled"
+2023-12-24,measured,measured,measured,"new probes, scaled"
+2023-12-25,measured,measured,measured,"new probes, scaled"
+2023-12-26,measured,measured,measured,"new probes, scaled"
+2023-12-27,measured,measured,measured,"new probes, scaled"
+2023-12-28,measured,measured,measured,"new probes, scaled"
+2023-12-29,measured,measured,measured,"new probes, scaled"
+2023-12-30,measured,measured,measured,"new probes, scaled"
+2023-12-31,measured,measured,measured,"new probes, scaled"
